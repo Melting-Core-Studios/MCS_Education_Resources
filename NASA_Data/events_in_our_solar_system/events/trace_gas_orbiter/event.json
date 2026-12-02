@@ -35,26 +35,62 @@
         "name": "Departure",
         "whenUtc": "AUTO_FROM_DATA_START",
         "text": "The ExoMars spacecraft launched on March 14, 2016.",
-        "media": []
+        "media": [
+          {
+            "url": "https://explorationscience.esa.int/wp-content/uploads/2026/01/Artists-impression-of-the-Trace-Gas-Orbiter-showing-where-the-science-instruments-are-located.jpg",
+            "caption": "Trace Gas Orbiter instruments (artist's impression)",
+            "credit": "ESA/ATG medialab",
+            "source": "https://explorationscience.esa.int/project/exomars-trace-gas-orbiter-tgo/"
+          }
+        ]
       },
       {
         "name": "Schiaparelli separation",
         "whenUtc": "2016-10-16T00:00:00Z",
         "text": "The entry demonstrator separated from the orbiter.",
-        "media": []
+        "media": [
+          {
+            "url": "https://explorationscience.esa.int/wp-content/uploads/2026/01/Artists-impression-of-the-Trace-Gas-Orbiter-showing-where-the-science-instruments-are-located.jpg",
+            "caption": "Trace Gas Orbiter instruments (artist's impression)",
+            "credit": "ESA/ATG medialab",
+            "source": "https://explorationscience.esa.int/project/exomars-trace-gas-orbiter-tgo/"
+          }
+        ]
       },
       {
         "name": "Mars orbit insertion",
         "whenUtc": "2016-10-19T15:24:00Z",
         "text": "Completion of the Mars orbit insertion burn.",
-        "media": []
+        "media": [
+          {
+            "url": "https://explorationscience.esa.int/wp-content/uploads/2026/01/Artists-impression-of-the-Trace-Gas-Orbiter-showing-where-the-science-instruments-are-located.jpg",
+            "caption": "Trace Gas Orbiter instruments (artist's impression)",
+            "credit": "ESA/ATG medialab",
+            "source": "https://explorationscience.esa.int/project/exomars-trace-gas-orbiter-tgo/"
+          }
+        ]
       },
       {
         "name": "Early Mars orbit",
         "whenUtc": "AUTO_FROM_DATA_END",
         "text": "The track ends shortly after arrival; it is not a continuous record of the later mapping orbit.",
-        "media": []
+        "media": [
+          {
+            "url": "https://explorationscience.esa.int/wp-content/uploads/2026/01/Artists-impression-of-the-Trace-Gas-Orbiter-showing-where-the-science-instruments-are-located.jpg",
+            "caption": "Trace Gas Orbiter instruments (artist's impression)",
+            "credit": "ESA/ATG medialab",
+            "source": "https://explorationscience.esa.int/project/exomars-trace-gas-orbiter-tgo/"
+          }
+        ]
       }
     ]
-  }
+  },
+  "media": [
+    {
+      "url": "https://explorationscience.esa.int/wp-content/uploads/2026/01/Artists-impression-of-the-Trace-Gas-Orbiter-showing-where-the-science-instruments-are-located.jpg",
+      "caption": "Trace Gas Orbiter instruments (artist's impression)",
+      "credit": "ESA/ATG medialab",
+      "source": "https://explorationscience.esa.int/project/exomars-trace-gas-orbiter-tgo/"
+    }
+  ]
 }
