@@ -14,14 +14,28 @@
   ],
   "stages": [
     {
-      "name": "Start of ephemeris",
+      "name": "Early cruise",
       "whenUtc": "AUTO_FROM_DATA_START",
-      "text": "Beginning of the verified trajectory interval."
+      "text": "Europa Clipper launched on October 14, 2024. The playback begins with the first full day of the selected Horizons trajectory."
     },
     {
-      "name": "End of ephemeris",
+      "name": "Mars gravity assist",
+      "whenUtc": "2025-03-01T00:00:00Z",
+      "text": "March 1, 2025: the spacecraft passed about 884 km above Mars and reshaped its orbit. This stage marks the encounter day, not the exact closest approach."
+    },
+    {
+      "name": "Earth gravity assist",
+      "whenUtc": "2026-12-03T20:14:00Z",
+      "text": "NASA's November 25, 2026 forecast places closest approach at approximately 20:14 UTC, with an altitude of 3,140–3,450 km. Predicted vectors are subject to refinement."
+    },
+    {
+      "name": "End of available cruise data",
       "whenUtc": "AUTO_FROM_DATA_END",
-      "text": "End of the available trajectory interval."
+      "text": "The last available sample in this feed. Jupiter orbit insertion is planned for April 2030; the current visualization does not extrapolate beyond its supplied trajectory."
     }
+  ],
+  "hiDatasetIds": [
+    "europa_clipper_mars_ga_10m",
+    "europa_clipper_earth_ga_10m"
   ]
 }
