@@ -33,26 +33,62 @@
         "name": "Early cruise",
         "whenUtc": "AUTO_FROM_DATA_START",
         "text": "Launched on August 25, 2003, the observatory entered a heliocentric Earth-trailing orbit.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia20/pia20913/PIA20913.jpg",
+            "caption": "Spitzer Beyond phase (artist's concept)",
+            "credit": "NASA/JPL-Caltech",
+            "source": "https://science.nasa.gov/photojournal/spitzer-beyond-artists-concept/"
+          }
+        ]
       },
       {
         "name": "Warm mission",
         "whenUtc": "2009-07-01T00:00:00Z",
         "text": "After its cryogenic coolant was exhausted in 2009, Spitzer continued infrared observations. This stage marks the mid-2009 transition period.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia20/pia20913/PIA20913.jpg",
+            "caption": "Spitzer Beyond phase (artist's concept)",
+            "credit": "NASA/JPL-Caltech",
+            "source": "https://science.nasa.gov/photojournal/spitzer-beyond-artists-concept/"
+          }
+        ]
       },
       {
         "name": "Mission end",
         "whenUtc": "2020-01-30T00:00:00Z",
         "text": "NASA decommissioned the observatory.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia20/pia20913/PIA20913.jpg",
+            "caption": "Spitzer Beyond phase (artist's concept)",
+            "credit": "NASA/JPL-Caltech",
+            "source": "https://science.nasa.gov/photojournal/spitzer-beyond-artists-concept/"
+          }
+        ]
       },
       {
         "name": "End of track",
         "whenUtc": "AUTO_FROM_DATA_END",
         "text": "End of the selected ephemeris interval.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia20/pia20913/PIA20913.jpg",
+            "caption": "Spitzer Beyond phase (artist's concept)",
+            "credit": "NASA/JPL-Caltech",
+            "source": "https://science.nasa.gov/photojournal/spitzer-beyond-artists-concept/"
+          }
+        ]
       }
     ]
-  }
+  },
+  "media": [
+    {
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia20/pia20913/PIA20913.jpg",
+      "caption": "Spitzer Beyond phase (artist's concept)",
+      "credit": "NASA/JPL-Caltech",
+      "source": "https://science.nasa.gov/photojournal/spitzer-beyond-artists-concept/"
+    }
+  ]
 }
