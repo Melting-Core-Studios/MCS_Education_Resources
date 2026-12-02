@@ -33,20 +33,49 @@
         "name": "Heliocentric orbit",
         "whenUtc": "AUTO_FROM_DATA_START",
         "text": "Follow the asteroid itself, rather than the spacecraft.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02468/PIA02468.jpg",
+            "caption": "Eros photographed on February 14, 2000 by NEAR Shoemaker",
+            "credit": "NASA/JPL/JHUAPL",
+            "source": "https://science.nasa.gov/photojournal/over-eros-horizon/"
+          }
+        ]
       },
       {
         "name": "NEAR enters orbit",
         "whenUtc": "2000-02-14T00:00:00Z",
         "text": "NEAR Shoemaker became the first spacecraft to orbit an asteroid.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02468/PIA02468.jpg",
+            "caption": "Eros photographed on February 14, 2000 by NEAR Shoemaker",
+            "credit": "NASA/JPL/JHUAPL",
+            "source": "https://science.nasa.gov/photojournal/over-eros-horizon/"
+          }
+        ]
       },
       {
         "name": "End of track",
         "whenUtc": "AUTO_FROM_DATA_END",
         "text": "End of the selected historical interval.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02468/PIA02468.jpg",
+            "caption": "Eros photographed on February 14, 2000 by NEAR Shoemaker",
+            "credit": "NASA/JPL/JHUAPL",
+            "source": "https://science.nasa.gov/photojournal/over-eros-horizon/"
+          }
+        ]
       }
     ]
-  }
+  },
+  "media": [
+    {
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02468/PIA02468.jpg",
+      "caption": "Eros photographed on February 14, 2000 by NEAR Shoemaker",
+      "credit": "NASA/JPL/JHUAPL",
+      "source": "https://science.nasa.gov/photojournal/over-eros-horizon/"
+    }
+  ]
 }
