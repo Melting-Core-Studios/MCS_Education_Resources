@@ -1,0 +1,470 @@
+{
+  "schema": "mcs-event-batch-v1",
+  "events": [
+    {
+      "id": "new_horizons",
+      "title": "New Horizons",
+      "subtitle": "Pluto and the Kuiper Belt",
+      "type": "mission",
+      "target": "-98",
+      "curatedModel": "NASA_Data/models/sattelite_new_horizons.glb",
+      "modelCredit": "MCS Education curated 3D asset (existing repository)",
+      "source": "https://science.nasa.gov/mission/new-horizons/",
+      "start": "2006-01-20",
+      "end": "2019-02-01",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/new_horizons/manifest.json",
+      "probeDatasetId": "new_horizons_1d",
+      "hiDatasetIds": [
+        "new_horizons_pluto_10m",
+        "new_horizons_arrokoth_10m"
+      ],
+      "windows": [
+        {
+          "id": "new_horizons_pluto_10m",
+          "start": "2015-07-13",
+          "end": "2015-07-16"
+        },
+        {
+          "id": "new_horizons_arrokoth_10m",
+          "start": "2018-12-31",
+          "end": "2019-01-03"
+        }
+      ],
+      "launchedBy": "NASA",
+      "launchYear": "2006",
+      "nationsInvolved": "USA",
+      "stages": [
+        {
+          "name": "Departure",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Cruise after the January 19, 2006 launch."
+        },
+        {
+          "name": "Jupiter gravity assist",
+          "whenUtc": "2007-02-28T00:00:00Z",
+          "text": "Jupiter accelerated the spacecraft toward Pluto."
+        },
+        {
+          "name": "Pluto flyby",
+          "whenUtc": "2015-07-14T00:00:00Z",
+          "text": "The first close exploration of Pluto and its moons."
+        },
+        {
+          "name": "Arrokoth flyby",
+          "whenUtc": "2019-01-01T00:00:00Z",
+          "text": "New Horizons explored the contact binary Arrokoth."
+        },
+        {
+          "name": "Kuiper Belt cruise",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected historical interval."
+        }
+      ]
+    },
+    {
+      "id": "spitzer",
+      "title": "Spitzer Space Telescope",
+      "subtitle": "Infrared observatory in an Earth-trailing orbit",
+      "type": "mission",
+      "target": "-79",
+      "curatedModel": "NASA_Data/models/telescope_spitzer.glb",
+      "modelCredit": "MCS Education curated 3D asset (existing repository)",
+      "source": "https://science.nasa.gov/mission/spitzer/",
+      "start": "2003-08-26",
+      "end": "2020-02-01",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/spitzer/manifest.json",
+      "probeDatasetId": "spitzer_1d",
+      "hiDatasetIds": [],
+      "windows": [],
+      "launchedBy": "NASA",
+      "launchYear": "2003",
+      "nationsInvolved": "USA",
+      "stages": [
+        {
+          "name": "Early cruise",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Launched on August 25, 2003, the observatory entered a heliocentric Earth-trailing orbit."
+        },
+        {
+          "name": "Warm mission",
+          "whenUtc": "2009-07-01T00:00:00Z",
+          "text": "After its cryogenic coolant was exhausted in 2009, Spitzer continued infrared observations. This stage marks the mid-2009 transition period."
+        },
+        {
+          "name": "Mission end",
+          "whenUtc": "2020-01-30T00:00:00Z",
+          "text": "NASA decommissioned the observatory."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected ephemeris interval."
+        }
+      ]
+    },
+    {
+      "id": "trace_gas_orbiter",
+      "title": "ExoMars Trace Gas Orbiter",
+      "subtitle": "Earth-to-Mars cruise and orbit insertion",
+      "type": "mission",
+      "target": "-143",
+      "curatedModel": "NASA_Data/models/spacecraft_trace_gas_orbiter.glb",
+      "modelCredit": "MCS Education curated 3D asset (existing repository)",
+      "source": "https://www.esa.int/missions/about-us/directorates/human-and-robotic-exploration/mars/exomars/trace-gas-orbiter",
+      "start": "2016-03-15",
+      "end": "2016-10-22",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/trace_gas_orbiter/manifest.json",
+      "probeDatasetId": "trace_gas_orbiter_1d",
+      "hiDatasetIds": [
+        "trace_gas_orbiter_mars_arrival_10m"
+      ],
+      "windows": [
+        {
+          "id": "trace_gas_orbiter_mars_arrival_10m",
+          "start": "2016-10-18",
+          "end": "2016-10-22"
+        }
+      ],
+      "launchedBy": "ESA / Roscosmos",
+      "launchYear": "2016",
+      "nationsInvolved": "Europe / Russia",
+      "stages": [
+        {
+          "name": "Departure",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "The ExoMars spacecraft launched on March 14, 2016."
+        },
+        {
+          "name": "Schiaparelli separation",
+          "whenUtc": "2016-10-16T00:00:00Z",
+          "text": "The entry demonstrator separated from the orbiter."
+        },
+        {
+          "name": "Mars orbit insertion",
+          "whenUtc": "2016-10-19T15:24:00Z",
+          "text": "Completion of the Mars orbit insertion burn."
+        },
+        {
+          "name": "Early Mars orbit",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "The track ends shortly after arrival; it is not a continuous record of the later mapping orbit."
+        }
+      ]
+    },
+    {
+      "id": "marco_a",
+      "title": "MarCO-A (WALL-E)",
+      "subtitle": "CubeSat technology demonstration at Mars",
+      "type": "mission",
+      "target": "-65",
+      "curatedModel": "NASA_Data/models/MarCO.glb",
+      "modelCredit": "MCS Education curated 3D asset (existing repository)",
+      "source": "https://science.nasa.gov/mission/marco/",
+      "start": "2018-05-06",
+      "end": "2018-11-29",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/marco_a/manifest.json",
+      "probeDatasetId": "marco_a_1d",
+      "hiDatasetIds": [
+        "marco_a_mars_flyby_10m"
+      ],
+      "windows": [
+        {
+          "id": "marco_a_mars_flyby_10m",
+          "start": "2018-11-25",
+          "end": "2018-11-28"
+        }
+      ],
+      "launchedBy": "NASA / JPL",
+      "launchYear": "2018",
+      "nationsInvolved": "USA",
+      "stages": [
+        {
+          "name": "Interplanetary cruise",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Launched with InSight on May 5, 2018."
+        },
+        {
+          "name": "Mars flyby",
+          "whenUtc": "2018-11-26T00:00:00Z",
+          "text": "The CubeSat flew past Mars and relayed InSight landing data."
+        },
+        {
+          "name": "Post-flyby cruise",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected historical trajectory."
+        }
+      ]
+    },
+    {
+      "id": "marco_b",
+      "title": "MarCO-B (EVE)",
+      "subtitle": "CubeSat technology demonstration at Mars",
+      "type": "mission",
+      "target": "-66",
+      "curatedModel": "NASA_Data/models/MarCO.glb",
+      "modelCredit": "MCS Education curated 3D asset (existing repository)",
+      "source": "https://science.nasa.gov/mission/marco/",
+      "start": "2018-05-06",
+      "end": "2018-11-29",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/marco_b/manifest.json",
+      "probeDatasetId": "marco_b_1d",
+      "hiDatasetIds": [
+        "marco_b_mars_flyby_10m"
+      ],
+      "windows": [
+        {
+          "id": "marco_b_mars_flyby_10m",
+          "start": "2018-11-25",
+          "end": "2018-11-28"
+        }
+      ],
+      "launchedBy": "NASA / JPL",
+      "launchYear": "2018",
+      "nationsInvolved": "USA",
+      "stages": [
+        {
+          "name": "Interplanetary cruise",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Launched with InSight on May 5, 2018."
+        },
+        {
+          "name": "Mars flyby",
+          "whenUtc": "2018-11-26T00:00:00Z",
+          "text": "The CubeSat flew past Mars and relayed InSight landing data."
+        },
+        {
+          "name": "Post-flyby cruise",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected historical trajectory."
+        }
+      ]
+    },
+    {
+      "id": "eros",
+      "title": "Asteroid (433) Eros",
+      "subtitle": "NEAR Shoemaker target",
+      "type": "small-body",
+      "target": "433;",
+      "curatedModel": "NASA_Data/models/asteroid_eros.glb",
+      "modelCredit": "MCS Education curated 3D asset (existing repository)",
+      "source": "https://science.nasa.gov/deep-space-exploration/",
+      "start": "2000-01-01",
+      "end": "2001-04-01",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/eros/manifest.json",
+      "probeDatasetId": "eros_1d",
+      "hiDatasetIds": [],
+      "windows": [],
+      "launchedBy": null,
+      "launchYear": null,
+      "nationsInvolved": null,
+      "stages": [
+        {
+          "name": "Heliocentric orbit",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Follow the asteroid itself, rather than the spacecraft."
+        },
+        {
+          "name": "NEAR enters orbit",
+          "whenUtc": "2000-02-14T00:00:00Z",
+          "text": "NEAR Shoemaker became the first spacecraft to orbit an asteroid."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected historical interval."
+        }
+      ]
+    },
+    {
+      "id": "itokawa",
+      "title": "Asteroid (25143) Itokawa",
+      "subtitle": "Hayabusa sample-return target",
+      "type": "small-body",
+      "target": "25143;",
+      "curatedModel": "NASA_Data/models/asteroid_itokawa.glb",
+      "modelCredit": "MCS Education curated 3D asset (existing repository)",
+      "source": "https://science.nasa.gov/deep-space-exploration/",
+      "start": "2005-01-01",
+      "end": "2010-07-01",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/itokawa/manifest.json",
+      "probeDatasetId": "itokawa_1d",
+      "hiDatasetIds": [],
+      "windows": [],
+      "launchedBy": null,
+      "launchYear": null,
+      "nationsInvolved": null,
+      "stages": [
+        {
+          "name": "Heliocentric orbit",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Follow the asteroid itself during the Hayabusa mission period."
+        },
+        {
+          "name": "Hayabusa sample return",
+          "whenUtc": "2010-06-13T00:00:00Z",
+          "text": "Hayabusa returned material collected from Itokawa to Earth."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected historical interval."
+        }
+      ]
+    },
+    {
+      "id": "vesta",
+      "title": "Asteroid (4) Vesta",
+      "subtitle": "Dawn's first main-belt destination",
+      "type": "small-body",
+      "target": "4;",
+      "curatedModel": "NASA_Data/models/asteroid_vesta.glb",
+      "modelCredit": "MCS Education curated 3D asset (existing repository)",
+      "source": "https://science.nasa.gov/deep-space-exploration/",
+      "start": "2011-01-01",
+      "end": "2013-01-01",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/vesta/manifest.json",
+      "probeDatasetId": "vesta_1d",
+      "hiDatasetIds": [],
+      "windows": [],
+      "launchedBy": null,
+      "launchYear": null,
+      "nationsInvolved": null,
+      "stages": [
+        {
+          "name": "Heliocentric orbit",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Follow Vesta during Dawn's exploration period."
+        },
+        {
+          "name": "Dawn orbit",
+          "whenUtc": "2011-07-16T00:00:00Z",
+          "text": "Dawn entered orbit around Vesta."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected historical interval."
+        }
+      ]
+    },
+    {
+      "id": "ceres",
+      "title": "Dwarf planet Ceres",
+      "subtitle": "Dawn's second main-belt destination",
+      "type": "small-body",
+      "target": "1;",
+      "curatedModel": "NASA_Data/models/moon_ceres.glb",
+      "modelCredit": "MCS Education curated 3D asset (existing repository)",
+      "source": "https://science.nasa.gov/deep-space-exploration/",
+      "start": "2015-01-01",
+      "end": "2019-01-01",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/ceres/manifest.json",
+      "probeDatasetId": "ceres_1d",
+      "hiDatasetIds": [],
+      "windows": [],
+      "launchedBy": null,
+      "launchYear": null,
+      "nationsInvolved": null,
+      "stages": [
+        {
+          "name": "Heliocentric orbit",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Follow Ceres, the largest object in the main asteroid belt."
+        },
+        {
+          "name": "Dawn arrival period",
+          "whenUtc": "2015-03-07T00:00:00Z",
+          "text": "Dawn became the first spacecraft to orbit a dwarf planet. The marker represents the March 2015 arrival period."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected historical interval."
+        }
+      ]
+    },
+    {
+      "id": "pluto",
+      "title": "Dwarf planet Pluto",
+      "subtitle": "New Horizons flyby target",
+      "type": "small-body",
+      "target": "999",
+      "curatedModel": "NASA_Data/models/planet_pluto.glb",
+      "modelCredit": "MCS Education curated 3D asset (existing repository)",
+      "source": "https://science.nasa.gov/mission/new-horizons/",
+      "start": "2015-01-01",
+      "end": "2016-01-01",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/pluto/manifest.json",
+      "probeDatasetId": "pluto_1d",
+      "hiDatasetIds": [],
+      "windows": [],
+      "launchedBy": null,
+      "launchYear": null,
+      "nationsInvolved": null,
+      "stages": [
+        {
+          "name": "Heliocentric orbit",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Follow Pluto during the New Horizons encounter year."
+        },
+        {
+          "name": "New Horizons flyby",
+          "whenUtc": "2015-07-14T00:00:00Z",
+          "text": "The spacecraft explored the Pluto system for the first time."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected historical interval."
+        }
+      ]
+    },
+    {
+      "id": "arrokoth",
+      "title": "Kuiper Belt object (486958) Arrokoth",
+      "subtitle": "New Horizons extended mission target",
+      "type": "small-body",
+      "target": "486958;",
+      "curatedModel": "NASA_Data/models/object_arrokoth.glb",
+      "modelCredit": "MCS Education curated 3D asset (existing repository)",
+      "source": "https://science.nasa.gov/mission/new-horizons/",
+      "start": "2018-01-01",
+      "end": "2020-01-01",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/arrokoth/manifest.json",
+      "probeDatasetId": "arrokoth_1d",
+      "hiDatasetIds": [],
+      "windows": [],
+      "launchedBy": null,
+      "launchYear": null,
+      "nationsInvolved": null,
+      "stages": [
+        {
+          "name": "Heliocentric orbit",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Follow the distant Kuiper Belt object itself."
+        },
+        {
+          "name": "New Horizons flyby",
+          "whenUtc": "2019-01-01T00:00:00Z",
+          "text": "New Horizons explored this contact binary."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected historical interval."
+        }
+      ]
+    }
+  ]
+}
