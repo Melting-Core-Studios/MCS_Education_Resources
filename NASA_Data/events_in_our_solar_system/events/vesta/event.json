@@ -33,20 +33,49 @@
         "name": "Heliocentric orbit",
         "whenUtc": "AUTO_FROM_DATA_START",
         "text": "Follow Vesta during Dawn's exploration period.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia14/pia14778/PIA14778.jpg",
+            "caption": "Vesta photographed by Dawn on July 24, 2011",
+            "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+            "source": "https://science.nasa.gov/photojournal/a-full-frame-view-of-vesta/"
+          }
+        ]
       },
       {
         "name": "Dawn orbit",
         "whenUtc": "2011-07-16T00:00:00Z",
         "text": "Dawn entered orbit around Vesta.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia14/pia14778/PIA14778.jpg",
+            "caption": "Vesta photographed by Dawn on July 24, 2011",
+            "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+            "source": "https://science.nasa.gov/photojournal/a-full-frame-view-of-vesta/"
+          }
+        ]
       },
       {
         "name": "End of track",
         "whenUtc": "AUTO_FROM_DATA_END",
         "text": "End of the selected historical interval.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia14/pia14778/PIA14778.jpg",
+            "caption": "Vesta photographed by Dawn on July 24, 2011",
+            "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+            "source": "https://science.nasa.gov/photojournal/a-full-frame-view-of-vesta/"
+          }
+        ]
       }
     ]
-  }
+  },
+  "media": [
+    {
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia14/pia14778/PIA14778.jpg",
+      "caption": "Vesta photographed by Dawn on July 24, 2011",
+      "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+      "source": "https://science.nasa.gov/photojournal/a-full-frame-view-of-vesta/"
+    }
+  ]
 }
