@@ -33,20 +33,49 @@
         "name": "Heliocentric orbit",
         "whenUtc": "AUTO_FROM_DATA_START",
         "text": "Follow Ceres, the largest object in the main asteroid belt.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia19/pia19050/PIA19050.jpg",
+            "caption": "Ceres photographed during Dawn's approach in December 2014",
+            "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+            "source": "https://science.nasa.gov/photojournal/enhanced-early-view-of-ceres-from-dawn/"
+          }
+        ]
       },
       {
         "name": "Dawn arrival period",
         "whenUtc": "2015-03-07T00:00:00Z",
         "text": "Dawn became the first spacecraft to orbit a dwarf planet. The marker represents the March 2015 arrival period.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia19/pia19050/PIA19050.jpg",
+            "caption": "Ceres photographed during Dawn's approach in December 2014",
+            "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+            "source": "https://science.nasa.gov/photojournal/enhanced-early-view-of-ceres-from-dawn/"
+          }
+        ]
       },
       {
         "name": "End of track",
         "whenUtc": "AUTO_FROM_DATA_END",
         "text": "End of the selected historical interval.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia19/pia19050/PIA19050.jpg",
+            "caption": "Ceres photographed during Dawn's approach in December 2014",
+            "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+            "source": "https://science.nasa.gov/photojournal/enhanced-early-view-of-ceres-from-dawn/"
+          }
+        ]
       }
     ]
-  }
+  },
+  "media": [
+    {
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia19/pia19050/PIA19050.jpg",
+      "caption": "Ceres photographed during Dawn's approach in December 2014",
+      "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+      "source": "https://science.nasa.gov/photojournal/enhanced-early-view-of-ceres-from-dawn/"
+    }
+  ]
 }
