@@ -1,0 +1,16 @@
+{
+  "schema": "mcs-automated-models-v1",
+  "models": [
+    {
+      "id": "europa_clipper",
+      "path": "NASA_Data/models/automated/europa_clipper.glb",
+      "source": "https://assets.science.nasa.gov/content/dam/science/missions/europa-clipper/3d/clipper_spacecraft.glb",
+      "resolvedSource": "https://assets.science.nasa.gov/content/dam/science/missions/europa-clipper/3d/clipper_spacecraft.glb",
+      "sourcePage": "https://science.nasa.gov/missions/europa-clipper/europa-clipper-resources/europa-clipper-downloadable-3d-model/",
+      "credit": "NASA / Europa Clipper Team",
+      "rights": "NASA 3D Resources; review applicable NASA media usage guidelines and any third-party credits before redistribution",
+      "bytes": 35706144,
+      "sha256": "a3f5e4533b31bf4bb25f4332f6879055dfd744f3ff9add23bfa9bdfbefd4f7fe"
+    }
+  ]
+}
