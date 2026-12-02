@@ -35,10 +35,10 @@
         "text": "Follow Ceres, the largest object in the main asteroid belt.",
         "media": [
           {
-            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia19/pia19050/PIA19050.jpg",
-            "caption": "Ceres photographed during Dawn's approach in December 2014",
+            "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia21/pia21906/PIA21906.jpg?fit=clip&w=1200&h=1200",
+            "caption": "Ceres orthographic mosaic centred on Occator crater, from Dawn observations",
             "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
-            "source": "https://science.nasa.gov/photojournal/enhanced-early-view-of-ceres-from-dawn/"
+            "source": "https://science.nasa.gov/photojournal/high-resolution-ceres-view/"
           }
         ]
       },
@@ -48,10 +48,10 @@
         "text": "Dawn became the first spacecraft to orbit a dwarf planet. The marker represents the March 2015 arrival period.",
         "media": [
           {
-            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia19/pia19050/PIA19050.jpg",
-            "caption": "Ceres photographed during Dawn's approach in December 2014",
+            "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia21/pia21906/PIA21906.jpg?fit=clip&w=1200&h=1200",
+            "caption": "Ceres orthographic mosaic centred on Occator crater, from Dawn observations",
             "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
-            "source": "https://science.nasa.gov/photojournal/enhanced-early-view-of-ceres-from-dawn/"
+            "source": "https://science.nasa.gov/photojournal/high-resolution-ceres-view/"
           }
         ]
       },
@@ -61,10 +61,10 @@
         "text": "End of the selected historical interval.",
         "media": [
           {
-            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia19/pia19050/PIA19050.jpg",
-            "caption": "Ceres photographed during Dawn's approach in December 2014",
+            "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia21/pia21906/PIA21906.jpg?fit=clip&w=1200&h=1200",
+            "caption": "Ceres orthographic mosaic centred on Occator crater, from Dawn observations",
             "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
-            "source": "https://science.nasa.gov/photojournal/enhanced-early-view-of-ceres-from-dawn/"
+            "source": "https://science.nasa.gov/photojournal/high-resolution-ceres-view/"
           }
         ]
       }
@@ -72,10 +72,10 @@
   },
   "media": [
     {
-      "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia19/pia19050/PIA19050.jpg",
-      "caption": "Ceres photographed during Dawn's approach in December 2014",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia21/pia21906/PIA21906.jpg?fit=clip&w=1200&h=1200",
+      "caption": "Ceres orthographic mosaic centred on Occator crater, from Dawn observations",
       "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
-      "source": "https://science.nasa.gov/photojournal/enhanced-early-view-of-ceres-from-dawn/"
+      "source": "https://science.nasa.gov/photojournal/high-resolution-ceres-view/"
     }
   ]
 }
