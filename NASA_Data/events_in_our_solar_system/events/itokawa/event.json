@@ -35,10 +35,10 @@
         "text": "Follow the asteroid itself during the Hayabusa mission period.",
         "media": [
           {
-            "url": "https://apod.nasa.gov/apod/image/0606/itokawa_hayabusa_big.jpg",
-            "caption": "Itokawa photographed by Hayabusa (mission reference image)",
-            "credit": "JAXA/ISAS",
-            "source": "https://science.nasa.gov/image-article/apod-2026-june-30-unusually-smooth-sections-of-asteroid-itokawa/"
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Itokawa.jpg",
+            "caption": "Radar-derived Itokawa shape model, coloured by gravitational slope (not a spacecraft photograph)",
+            "credit": "S. J. Ostro et al., NASA/JPL",
+            "source": "https://commons.wikimedia.org/wiki/File:Itokawa.jpg"
           }
         ]
       },
@@ -48,10 +48,10 @@
         "text": "Hayabusa returned material collected from Itokawa to Earth.",
         "media": [
           {
-            "url": "https://apod.nasa.gov/apod/image/0606/itokawa_hayabusa_big.jpg",
-            "caption": "Itokawa photographed by Hayabusa (mission reference image)",
-            "credit": "JAXA/ISAS",
-            "source": "https://science.nasa.gov/image-article/apod-2026-june-30-unusually-smooth-sections-of-asteroid-itokawa/"
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Itokawa.jpg",
+            "caption": "Radar-derived Itokawa shape model, coloured by gravitational slope (not a spacecraft photograph)",
+            "credit": "S. J. Ostro et al., NASA/JPL",
+            "source": "https://commons.wikimedia.org/wiki/File:Itokawa.jpg"
           }
         ]
       },
@@ -61,10 +61,10 @@
         "text": "End of the selected historical interval.",
         "media": [
           {
-            "url": "https://apod.nasa.gov/apod/image/0606/itokawa_hayabusa_big.jpg",
-            "caption": "Itokawa photographed by Hayabusa (mission reference image)",
-            "credit": "JAXA/ISAS",
-            "source": "https://science.nasa.gov/image-article/apod-2026-june-30-unusually-smooth-sections-of-asteroid-itokawa/"
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Itokawa.jpg",
+            "caption": "Radar-derived Itokawa shape model, coloured by gravitational slope (not a spacecraft photograph)",
+            "credit": "S. J. Ostro et al., NASA/JPL",
+            "source": "https://commons.wikimedia.org/wiki/File:Itokawa.jpg"
           }
         ]
       }
@@ -72,10 +72,10 @@
   },
   "media": [
     {
-      "url": "https://apod.nasa.gov/apod/image/0606/itokawa_hayabusa_big.jpg",
-      "caption": "Itokawa photographed by Hayabusa (mission reference image)",
-      "credit": "JAXA/ISAS",
-      "source": "https://science.nasa.gov/image-article/apod-2026-june-30-unusually-smooth-sections-of-asteroid-itokawa/"
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Itokawa.jpg",
+      "caption": "Radar-derived Itokawa shape model, coloured by gravitational slope (not a spacecraft photograph)",
+      "credit": "S. J. Ostro et al., NASA/JPL",
+      "source": "https://commons.wikimedia.org/wiki/File:Itokawa.jpg"
     }
   ]
 }
