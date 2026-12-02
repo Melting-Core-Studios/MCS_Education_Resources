@@ -1,4 +1,4 @@
-import argparse, json, math, os, re, time
+import argparse, csv, io, json, math, os, re, time, sys
 import urllib.parse
 from datetime import datetime, timezone
 import requests
@@ -20,6 +20,8 @@ def beautify_system_name(raw):
     s = re.sub(r"\s+", " ", str("" if raw is None else raw)).strip()
     if not s:
         return s
+    if re.match(r"^(alf|alpha)\s+(cen|centauri)\b", s, flags=re.I):
+        s = re.sub(r"^(alf|alpha)\s+(cen|centauri)\b", "Alpha Centauri", s, flags=re.I)
     if re.match(r"^Proxima\s+Cen\b", s, flags=re.I):
         s = re.sub(r"^Proxima\s+Cen\b", "Proxima Centauri", s, flags=re.I)
     if re.match(r"^Alpha\s+Cen\b", s, flags=re.I):
@@ -46,7 +48,7 @@ def build_system_aliases(raw_name, pretty_name):
     if p:
         out.add(p)
     if re.match(r"^(Proxima\s+Cen|Proxima\s+Centauri|GJ\s*551|Gl\s*551)\b", r, flags=re.I):
-        out.update(["Proxima Centauri","Proxima Cen","GJ 551","Gl 551","Alpha Centauri"])
+        out.update(["Proxima Centauri","Proxima Cen","GJ 551","Gl 551"])
     if re.match(r"^(Alpha\s+Cen|Alpha\s+Centauri)\b", r, flags=re.I):
         out.update(["Alpha Centauri","Alpha Cen","Rigil Kentaurus"])
     b = beautify_system_name(r)
@@ -79,7 +81,7 @@ def build_exo_download_url(ps_maxrec):
     cols = [
         "hostname","sy_snum","sy_pnum","cb_flag","st_teff","st_lum","st_mass","st_rad","st_spectype",
         "pl_name","pl_letter","discoverymethod","disc_year","pul_flag","ptv_flag","etv_flag",
-        "pl_orbper","pl_orbsmax","pl_rade","pl_bmasse","pl_dens","pl_insol","pl_eqt"
+        "pl_orbper","pl_orbsmax","pl_orbeccen","pl_rade","pl_bmasse","pl_dens","pl_insol","pl_eqt"
     ]
     q = f"select {','.join(cols)} from ps where default_flag=1 order by hostname asc"
     enc = urllib.parse.quote_plus(q, safe=",=*()'\"")
@@ -98,9 +100,14 @@ def build_exo_stellarhosts_url(sh_maxrec):
 def normalize_gaia_dr3_id(v):
     if v is None:
         return None
-    s = str(v).strip()
-    s = re.sub(r"[^0-9]", "", s)
-    return s if s else None
+    # Never concatenate the DR release number with the source ID.
+    if isinstance(v, float):
+        return None  # precision may already have been lost
+    m = re.fullmatch(r"(?:Gaia\s+DR3\s+)?([0-9]+)", str(v).strip(), flags=re.I)
+    if not m:
+        return None
+    n = int(m.group(1))
+    return str(n) if 0 < n < 2**63 else None
 
 def to_num(v):
     try:
@@ -119,41 +126,25 @@ def fetch_gaia_astrometry(source_ids, session, chunk_size=700, tries=4):
     for i in range(0, len(source_ids), chunk_size):
         chunk = source_ids[i:i+chunk_size]
         id_list = ",".join(chunk)
-        adql = f"SELECT source_id,ra,dec,parallax FROM gaiadr3.gaia_source WHERE source_id IN ({id_list})"
-        data = {"REQUEST":"doQuery","LANG":"ADQL","FORMAT":"json","QUERY":adql}
+        adql = f"SELECT source_id,ra,dec,parallax,parallax_error FROM gaiadr3.gaia_source WHERE source_id IN ({id_list})"
+        data = {"REQUEST":"doQuery","LANG":"ADQL","FORMAT":"csv","QUERY":adql}
         last = None
         for t in range(tries):
             try:
                 r = session.post(GAIA_TAP_SYNC_URL, data=data, timeout=180)
                 r.raise_for_status()
-                j = r.json()
-                # Gaia json includes "data" list in same order as "fields"
-                fields = [f["name"] for f in j.get("fields",[])]
-                rows = j.get("data",[])
-                idx_sid = fields.index("source_id") if "source_id" in fields else None
-                idx_ra = fields.index("ra") if "ra" in fields else None
-                idx_dec = fields.index("dec") if "dec" in fields else None
-                idx_plx = fields.index("parallax") if "parallax" in fields else None
-                if idx_sid is None:
-                    break
-                for row in rows:
-                    try:
-                        sid = str(int(row[idx_sid]))
-                    except Exception:
-                        continue
-                    ra = to_num(row[idx_ra]) if idx_ra is not None else None
-                    dec = to_num(row[idx_dec]) if idx_dec is not None else None
-                    plx = to_num(row[idx_plx]) if idx_plx is not None else None
-                    if ra is None or dec is None:
-                        continue
-                    out[sid] = {"ra":ra, "dec":dec, "parallax":plx}
+                for raw in csv.DictReader(io.StringIO(r.text)):
+                    row = {str(k).strip().lower(): v for k,v in raw.items()}
+                    sid = normalize_gaia_dr3_id(row.get("source_id"))
+                    ra, dec, plx = (to_num(row.get(k)) for k in ("ra","dec","parallax"))
+                    if sid and ra is not None and dec is not None:
+                        out[sid] = {"ra":ra,"dec":dec,"parallax":plx,"parallax_error":to_num(row.get("parallax_error"))}
                 break
             except Exception as e:
                 last = e
                 time.sleep(2.0*(t+1))
-        if last and i==0 and not out:
-            # if everything failed early, raise
-            pass
+        if last and not any(sid in out for sid in chunk):
+            print(f'Gaia chunk {i//chunk_size}: {last}', file=sys.stderr)
     return out
 
 def star_row_score(sr):
@@ -170,7 +161,8 @@ def dedupe_stellarhosts_rows(rows):
         if not isinstance(sr, dict):
             continue
         gid = normalize_gaia_dr3_id(sr.get("gaia_dr3_id"))
-        key = gid or (str(sr.get("hostname") or "").strip().lower())
+        # A star can have multiple literature rows, some lacking Gaia IDs.
+        key = beautify_system_name(sr.get("hostname") or "").casefold() or gid
         if not key:
             continue
         sc = star_row_score(sr)
@@ -284,9 +276,6 @@ def ingest_rows(rows, source_label, stars_by_system=None, host_to_system=None, p
                         hn = sr.get("hostname")
                         hn = str(hn).strip() if isinstance(hn, str) else (host if i == 0 else f"{host} companion {i+1}")
                         gid = normalize_gaia_dr3_id(sr.get("gaia_dr3_id"))
-                        a_au = 0.0 if i == 0 else 0.18 * i
-                        p_days = 0.0 if i == 0 else (25 + i * 7 if cat == "Binary stars" else (50 + i * 12))
-                        ph = 0.0 if i == 0 else 0.17 * i
                         st = {
                             "name": beautify_system_name(hn),
                             "type": "star",
@@ -295,16 +284,10 @@ def ingest_rows(rows, source_label, stars_by_system=None, host_to_system=None, p
                             "tempK": teff2,
                             "lum": lum2,
                             "gaiaDr3Id": gid,
-                            # fallback orbital layout if no Gaia positions are available for this system
-                            "orbitAU": a_au,
-                            "periodDays": p_days,
-                            "phase": ph
+                            "astrometry": {k:v for k,v in {"raDeg":to_num(sr.get("ra")), "decDeg":to_num(sr.get("dec")), "distancePc":to_num(sr.get("sy_dist"))}.items() if v is not None}
                         }
                         stars.append({k:v for k,v in st.items() if v is not None})
-                    if stars:
-                        stars[0]["orbitAU"] = 0.0
-                        stars[0]["periodDays"] = 0.0
-                        stars[0]["phase"] = 0.0
+
 
             if stars is None:
                 st = {
@@ -323,7 +306,7 @@ def ingest_rows(rows, source_label, stars_by_system=None, host_to_system=None, p
             sys = {
                 "category": cat,
                 "name": sy_name,
-                "primaryName": sy_name,
+                "primaryName": beautify_system_name(host),
                 "syName": sy_name_raw,
                 "rawName": sy_name_raw,
                 "aliases": aliases,
@@ -342,7 +325,7 @@ def ingest_rows(rows, source_label, stars_by_system=None, host_to_system=None, p
             continue
         a_au = to_num(r.get("pl_orbsmax"))
         per = to_num(r.get("pl_orbper"))
-        if a_au is None or per is None:
+        if a_au is None or per is None or a_au <= 0 or per <= 0:
             continue
         r_e = to_num(r.get("pl_rade"))
         m_e = to_num(r.get("pl_bmasse"))
@@ -367,9 +350,11 @@ def ingest_rows(rows, source_label, stars_by_system=None, host_to_system=None, p
             sys.setdefault("catalogFlags", {})["etv"] = True
         planet = {
             "name": pname,
+            "hostName": beautify_system_name(host),
+            "eccentricity": to_num(r.get("pl_orbeccen")),
             "aAU": a_au,
             "periodDays": per,
-            "radiusEarth": r_e if r_e is not None else 1.0,
+            "radiusEarth": r_e,
             "massEarth": m_e,
             "density": dens,
             "insol": insol,
@@ -378,7 +363,7 @@ def ingest_rows(rows, source_label, stars_by_system=None, host_to_system=None, p
             "discoveryYear": int(disc_year) if disc_year is not None else None,
             "circumbinary": True if cb else None,
             "detectionFlags": {"cb": cb, "pul": pul, "ptv": ptv, "etv": etv},
-            "spinPeriodHours": per * 24.0
+            "spinPeriodHours": None
         }
         sys["planets"].append({k:v for k,v in planet.items() if v is not None})
         if disc_method and disc_method not in sys["discoveryMethods"]:
@@ -387,79 +372,57 @@ def ingest_rows(rows, source_label, stars_by_system=None, host_to_system=None, p
 
 
 def enrich_multi_star_positions(systems, session):
-    # Collect Gaia IDs for stars in multi-star systems only
-    gaia_ids = []
-    for sys in systems:
-        try:
-            snum = sys.get("catalogFlags", {}).get("sy_snum")
-        except Exception:
-            snum = None
-        if snum is None or snum < 2:
-            continue
-        for s in (sys.get("stars") or []):
-            gid = s.get("gaiaDr3Id")
-            if gid:
-                gaia_ids.append(gid)
-    gaia_ids = sorted(set(gaia_ids))
-    if not gaia_ids:
-        return {"unique":0,"resolved":0,"positionedSystems":0}
-
-    astro = fetch_gaia_astrometry(gaia_ids, session)
-    resolved = len(astro)
-
+    ids = sorted({s["gaiaDr3Id"] for sy in systems for s in sy.get("stars",[]) if len(sy.get("stars",[])) > 1 and s.get("gaiaDr3Id")})
+    astro = fetch_gaia_astrometry(ids, session)
     positioned = 0
-    for sys in systems:
-        snum = sys.get("catalogFlags", {}).get("sy_snum")
-        if snum is None or snum < 2:
-            continue
-        stars = sys.get("stars") or []
+    for system in systems:
+        stars = system.get("stars", [])
         if len(stars) < 2:
             continue
-        # pick primary: match primaryName if possible
-        primary_name = (sys.get("primaryName") or sys.get("name") or "").strip()
-        primary = None
-        for s in stars:
-            if (s.get("name") or "").strip() == primary_name:
-                primary = s
-                break
-        if primary is None:
-            primary = stars[0]
-        gid0 = primary.get("gaiaDr3Id")
-        a0 = astro.get(gid0) if gid0 else None
-        if not a0:
+        primary = next((s for s in stars if s["name"].casefold() == system["primaryName"].casefold()), stars[0])
+        def measured(star):
+            a = astro.get(star.get("gaiaDr3Id"), {})
+            ra, dec, plx, err = (a.get(k) for k in ("ra","dec","parallax","parallax_error"))
+            # Independent inverse parallaxes are unreliable for close binaries.
+            # Only publish explicitly labelled astrometric estimates, not orbital elements.
+            if ra is not None and dec is not None and plx is not None and plx > 0 and err is not None and err > 0 and plx/err >= 10:
+                return cart_au_from_radec_dist(ra,dec,1000/plx)
+            return None
+        origin = measured(primary)
+        if origin is not None:
+            primary["posAU"] = [0,0,0]
+            primary["positionSource"] = "Gaia DR3 inverse-parallax estimate"
+            any_other = False
+            for star in stars:
+                if star is primary:
+                    continue
+                p = measured(star)
+                if p is None:
+                    continue
+                rel = [p[k]-origin[k] for k in range(3)]
+                if all(math.isfinite(v) for v in rel):
+                    star["posAU"] = rel
+                    star["positionSource"] = "Gaia DR3 inverse-parallax estimate"
+                    any_other = True
+            if any_other:
+                positioned += 1
+        system["positionFrame"] = {"origin":primary["name"],"axes":"ICRS Cartesian","units":"AU","epoch":"Gaia DR3 reference epoch J2016.0","kind":"astrometric estimate"}
+    return {"unique":len(ids),"resolved":len(astro),"positionedSystems":positioned}
+
+def apply_documented_hierarchies(systems):
+    # Literature-based teaching orbit, not an absolute sky-position ephemeris.
+    for system in systems:
+        if system.get("name") != "Alpha Centauri":
             continue
-
-        # distance for primary
-        plx0 = a0.get("parallax")
-        dist0 = (1000.0/plx0) if (plx0 is not None and plx0 > 0) else None
-        # system distance fallback if present
-        dist_sys = sys.get("distPc") or sys.get("sy_dist")
-        dist_sys = to_num(dist_sys)
-        dist0 = dist0 if dist0 else (dist_sys if dist_sys else 10.0)
-
-        p0 = cart_au_from_radec_dist(a0["ra"], a0["dec"], dist0)
-
-        # assign positions
-        primary["posAU"] = [0.0,0.0,0.0]
-        any_other = False
-        for s in stars:
-            if s is primary:
-                continue
-            gid = s.get("gaiaDr3Id")
-            a = astro.get(gid) if gid else None
-            if not a:
-                continue
-            plx = a.get("parallax")
-            dist = (1000.0/plx) if (plx is not None and plx > 0) else dist0
-            p = cart_au_from_radec_dist(a["ra"], a["dec"], dist)
-            rel = [p[0]-p0[0], p[1]-p0[1], p[2]-p0[2]]
-            # clamp insane values (safety)
-            if any(math.isfinite(v) for v in rel):
-                s["posAU"] = [float(rel[0]), float(rel[1]), float(rel[2])]
-                any_other = True
-        if any_other:
-            positioned += 1
-    return {"unique":len(gaia_ids),"resolved":resolved,"positionedSystems":positioned}
+        stars = {s["name"]:s for s in system.get("stars",[])}
+        if not {"Alpha Centauri A","Alpha Centauri B","Proxima Centauri"} <= stars.keys():
+            continue
+        system["stars"] = [stars[k] for k in ("Alpha Centauri A","Alpha Centauri B","Proxima Centauri")]
+        system["primaryName"] = "Alpha Centauri A"
+        system["multi"] = {"innerBinary":{"aTotalAU":23.4,"periodDays":79.9*365.25,"eccentricity":0.52,"members":["Alpha Centauri A","Alpha Centauri B"]},"outer":{"aTotalAU":8700,"periodDays":547000*365.25,"eccentricity":0.5,"meanAnomaly":math.pi,"companion":"Proxima Centauri"}}
+        system["orbitModel"] = {"kind":"illustrative Keplerian hierarchy","source":"https://doi.org/10.1051/0004-6361/201629930","notes":"Published approximate orbital dimensions; phases and orientation illustrative, not epoch-accurate."}
+        system["habitable"] = {"mode":"circumprimary"}
+    return systems
 
 def main():
     ap = argparse.ArgumentParser()
@@ -479,6 +442,7 @@ def main():
     systems = ingest_rows(ps_rows, source_label, stars_by_system, host_to_system, planet_cap=args.planet_cap)
 
     gaia_stats = enrich_multi_star_positions(systems, sess)
+    apply_documented_hierarchies(systems)
     now = datetime.now(timezone.utc).isoformat().replace("+00:00","Z")
     out = {
         "meta": {
