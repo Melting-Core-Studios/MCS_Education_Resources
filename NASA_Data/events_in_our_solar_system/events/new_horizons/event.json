@@ -36,32 +36,75 @@
         "name": "Departure",
         "whenUtc": "AUTO_FROM_DATA_START",
         "text": "Cruise after the January 19, 2006 launch.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia19/pia19857/PIA19857.jpg",
+            "caption": "Pluto in true color, reconstructed from New Horizons observations",
+            "credit": "NASA/JHUAPL/SwRI",
+            "source": "https://science.nasa.gov/photojournal/pluto-in-true-color/"
+          }
+        ]
       },
       {
         "name": "Jupiter gravity assist",
         "whenUtc": "2007-02-28T00:00:00Z",
         "text": "Jupiter accelerated the spacecraft toward Pluto.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia19/pia19857/PIA19857.jpg",
+            "caption": "Pluto in true color, reconstructed from New Horizons observations",
+            "credit": "NASA/JHUAPL/SwRI",
+            "source": "https://science.nasa.gov/photojournal/pluto-in-true-color/"
+          }
+        ]
       },
       {
         "name": "Pluto flyby",
         "whenUtc": "2015-07-14T00:00:00Z",
         "text": "The first close exploration of Pluto and its moons.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia19/pia19857/PIA19857.jpg",
+            "caption": "Pluto in true color, reconstructed from New Horizons observations",
+            "credit": "NASA/JHUAPL/SwRI",
+            "source": "https://science.nasa.gov/photojournal/pluto-in-true-color/"
+          }
+        ]
       },
       {
         "name": "Arrokoth flyby",
         "whenUtc": "2019-01-01T00:00:00Z",
         "text": "New Horizons explored the contact binary Arrokoth.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2020/10/STScI-01EVSSW4D16XY4DSV86HX9HN0H.png?fit=clip&h=1860&w=1302",
+            "caption": "Arrokoth photographed by New Horizons in 2018–2019",
+            "credit": "NASA/APL/SwRI/Roman Tkachenko",
+            "source": "https://science.nasa.gov/asset/webb/arrakoth-new-horizons/"
+          }
+        ]
       },
       {
         "name": "Kuiper Belt cruise",
         "whenUtc": "AUTO_FROM_DATA_END",
         "text": "End of the selected historical interval.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia19/pia19857/PIA19857.jpg",
+            "caption": "Pluto in true color, reconstructed from New Horizons observations",
+            "credit": "NASA/JHUAPL/SwRI",
+            "source": "https://science.nasa.gov/photojournal/pluto-in-true-color/"
+          }
+        ]
       }
     ]
-  }
+  },
+  "media": [
+    {
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia19/pia19857/PIA19857.jpg",
+      "caption": "Pluto in true color, reconstructed from New Horizons observations",
+      "credit": "NASA/JHUAPL/SwRI",
+      "source": "https://science.nasa.gov/photojournal/pluto-in-true-color/"
+    }
+  ]
 }
