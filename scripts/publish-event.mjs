@@ -40,8 +40,19 @@ export async function publish(spec,{write=false}={}){
   const body=bodies.find(x=>x.name===name);if(!body)throw Error('Missing '+name+' ephemeris');validatePV(body.pv,major.t_jd.length);
  }
  // The builder does not guess the physical frame or create synthetic trajectories.
- const center=String(pv.meta?.center??manifest.frame?.center??'').toLowerCase();
+ const center=String(pv.meta?.center??pv.meta?.frame?.center??manifest.frame?.center??'').toLowerCase();
  if(spec.center==='earth'?!['earth','@399','399','geocentric'].includes(center):!['@0','0','ssb','solar-system-barycenter','solar system barycenter'].includes(center))throw Error('Dataset centre does not match event specification: '+center);
+ const hiIds=spec.hiDatasetIds??[];
+ if(!Array.isArray(hiIds)||new Set(hiIds).size!==hiIds.length)throw Error('Invalid high-resolution dataset IDs');
+ for(const id of hiIds){
+  const ds=manifest.datasets.find(x=>x.id===id);
+  if(!ds?.file||ds===probe||ds===planets)throw Error('Missing high-resolution dataset: '+id);
+  const data=await json(dataPath(ds.file));
+  if(data.schema!=='mcs-ephem-v1')throw Error('Wrong high-resolution schema: '+id);
+  const [a,b]=validateTimes(data.t_jd);validatePV(data.pv,data.t_jd.length);
+  if(a<begin||b>end)throw Error('High-resolution dataset outside primary coverage: '+id);
+  if(String(data.meta?.center??data.meta?.frame?.center??manifest.frame?.center??'').toLowerCase()!==center)throw Error('High-resolution frame mismatch: '+id);
+ }
  const stages=spec.stages.map(s=>{
    if(typeof s.name!=='string'||!s.name.trim()||typeof s.text!=='string')throw Error('Invalid stage');
    const when=s.whenUtc;
@@ -55,7 +66,7 @@ export async function publish(spec,{write=false}={}){
  if(!Array.isArray(catalog.events))throw Error('Invalid event catalogue');
  const old=catalog.events.find(e=>e.id===spec.id);
  if(old?.enabled)throw Error('Refusing to overwrite an existing enabled event');
- const event={id:spec.id,title:spec.title,subtitle:spec.subtitle||'',type:spec.type||'mission',assets:{model:{url:urlRoot+model.path,credit:model.credit,source:model.sourcePage,scale:1,rotationDeg:[0,0,0]}},ephemeris:{mode:'static-feed',manifestUrl:urlRoot+manifestPath,probeDatasetId:spec.probeDatasetId,center:spec.center,trail:{enabled:true}},timeline:{stages:stages.map(s=>s.stage)}};
+ const event={id:spec.id,title:spec.title,subtitle:spec.subtitle||'',type:spec.type||'mission',assets:{model:{url:urlRoot+model.path,credit:model.credit,source:model.sourcePage,scale:1,rotationDeg:[0,0,0]}},ephemeris:{mode:'static-feed',manifestUrl:urlRoot+manifestPath,probeDatasetId:spec.probeDatasetId,hiDatasetIds:hiIds,center:spec.center,trail:{enabled:true}},timeline:{stages:stages.map(s=>s.stage)}};
  const entry={id:spec.id,title:spec.title,subtitle:spec.subtitle||'',type:event.type,launchedBy:spec.launchedBy||null,launchYear:spec.launchYear||null,nationsInvolved:spec.nationsInvolved||null,enabled:true,eventManifestUrl:urlRoot+eventPath};
  if(write){
   await output(eventPath,event);
