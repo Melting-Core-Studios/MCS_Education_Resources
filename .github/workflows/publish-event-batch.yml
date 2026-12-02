@@ -1,0 +1,45 @@
+name: Publish solar system event batch
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-event-batch.yml'
+      - 'NASA_Data/scripts/generate_ephemeris_batch.py'
+      - 'NASA_Data/events_in_our_solar_system/pending/mission-batch.json'
+      - 'scripts/publish-event-batch.mjs'
+permissions:
+  contents: write
+concurrency:
+  group: solar-system-event-batch
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: python -m pip install requests
+      - run: python NASA_Data/scripts/generate_ephemeris_batch.py
+      - run: node scripts/publish-event-batch.mjs
+      - name: Publish catalogue and validated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          node -e "const fs=require('fs');const base='NASA_Data/events_in_our_solar_system';const cat=require('./'+base+'/catalog.json');const specs=require('./'+base+'/pending/mission-batch.json');for(const s of specs.events){if(cat.events.some(e=>e.id===s.id&&e.enabled)&&fs.existsSync(base+'/events/'+s.id+'/event.json'))console.log(s.id)}" | while read -r id; do
+            git add -- "NASA_Data/events_in_our_solar_system/output/$id/" "NASA_Data/events_in_our_solar_system/events/$id/"
+          done
+          git add -- NASA_Data/events_in_our_solar_system/catalog.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish validated historical solar system events"
+          git pull --rebase origin main
+          git push origin HEAD:main
