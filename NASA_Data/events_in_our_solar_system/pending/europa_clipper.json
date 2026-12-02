@@ -1,0 +1,27 @@
+{
+  "id": "europa_clipper",
+  "title": "Europa Clipper",
+  "subtitle": "Journey to Jupiter and Europa",
+  "type": "mission-jupiter",
+  "modelId": "europa_clipper",
+  "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/europa_clipper/manifest.json",
+  "probeDatasetId": "europa_clipper_1d",
+  "center": "solar-system-barycenter",
+  "launchedBy": "NASA",
+  "launchYear": "2024",
+  "nationsInvolved": [
+    "USA"
+  ],
+  "stages": [
+    {
+      "name": "Start of ephemeris",
+      "whenUtc": "AUTO_FROM_DATA_START",
+      "text": "Beginning of the verified trajectory interval."
+    },
+    {
+      "name": "End of ephemeris",
+      "whenUtc": "AUTO_FROM_DATA_END",
+      "text": "End of the available trajectory interval."
+    }
+  ]
+}
