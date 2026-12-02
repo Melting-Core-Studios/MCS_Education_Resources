@@ -33,20 +33,49 @@
         "name": "Heliocentric orbit",
         "whenUtc": "AUTO_FROM_DATA_START",
         "text": "Follow the distant Kuiper Belt object itself.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2020/10/STScI-01EVSSW4D16XY4DSV86HX9HN0H.png?fit=clip&h=1860&w=1302",
+            "caption": "Arrokoth photographed by New Horizons in 2018–2019",
+            "credit": "NASA/APL/SwRI/Roman Tkachenko",
+            "source": "https://science.nasa.gov/asset/webb/arrakoth-new-horizons/"
+          }
+        ]
       },
       {
         "name": "New Horizons flyby",
         "whenUtc": "2019-01-01T00:00:00Z",
         "text": "New Horizons explored this contact binary.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2020/10/STScI-01EVSSW4D16XY4DSV86HX9HN0H.png?fit=clip&h=1860&w=1302",
+            "caption": "Arrokoth photographed by New Horizons in 2018–2019",
+            "credit": "NASA/APL/SwRI/Roman Tkachenko",
+            "source": "https://science.nasa.gov/asset/webb/arrakoth-new-horizons/"
+          }
+        ]
       },
       {
         "name": "End of track",
         "whenUtc": "AUTO_FROM_DATA_END",
         "text": "End of the selected historical interval.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2020/10/STScI-01EVSSW4D16XY4DSV86HX9HN0H.png?fit=clip&h=1860&w=1302",
+            "caption": "Arrokoth photographed by New Horizons in 2018–2019",
+            "credit": "NASA/APL/SwRI/Roman Tkachenko",
+            "source": "https://science.nasa.gov/asset/webb/arrakoth-new-horizons/"
+          }
+        ]
       }
     ]
-  }
+  },
+  "media": [
+    {
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2020/10/STScI-01EVSSW4D16XY4DSV86HX9HN0H.png?fit=clip&h=1860&w=1302",
+      "caption": "Arrokoth photographed by New Horizons in 2018–2019",
+      "credit": "NASA/APL/SwRI/Roman Tkachenko",
+      "source": "https://science.nasa.gov/asset/webb/arrakoth-new-horizons/"
+    }
+  ]
 }
