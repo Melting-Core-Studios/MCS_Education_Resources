@@ -1,0 +1,52 @@
+{
+  "id": "vesta",
+  "title": "Asteroid (4) Vesta",
+  "subtitle": "Dawn's first main-belt destination",
+  "type": "small-body",
+  "assets": {
+    "model": {
+      "url": "https://raw.githubusercontent.com/Melting-Core-Studios/MCS_Education_Resources/refs/heads/main/NASA_Data/models/asteroid_vesta.glb",
+      "credit": "MCS Education curated 3D asset (existing repository)",
+      "source": "https://science.nasa.gov/deep-space-exploration/",
+      "scale": 1,
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "ephemeris": {
+    "mode": "static-feed",
+    "manifestUrl": "https://raw.githubusercontent.com/Melting-Core-Studios/MCS_Education_Resources/refs/heads/main/NASA_Data/events_in_our_solar_system/output/vesta/manifest.json",
+    "probeDatasetId": "vesta_1d",
+    "hiDatasetIds": [],
+    "center": "solar-system-barycenter",
+    "trail": {
+      "enabled": true
+    }
+  },
+  "timeline": {
+    "summary": "",
+    "stages": [
+      {
+        "name": "Heliocentric orbit",
+        "whenUtc": "AUTO_FROM_DATA_START",
+        "text": "Follow Vesta during Dawn's exploration period.",
+        "media": []
+      },
+      {
+        "name": "Dawn orbit",
+        "whenUtc": "2011-07-16T00:00:00Z",
+        "text": "Dawn entered orbit around Vesta.",
+        "media": []
+      },
+      {
+        "name": "End of track",
+        "whenUtc": "AUTO_FROM_DATA_END",
+        "text": "End of the selected historical interval.",
+        "media": []
+      }
+    ]
+  }
+}

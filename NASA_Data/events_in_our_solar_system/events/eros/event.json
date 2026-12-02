@@ -1,0 +1,52 @@
+{
+  "id": "eros",
+  "title": "Asteroid (433) Eros",
+  "subtitle": "NEAR Shoemaker target",
+  "type": "small-body",
+  "assets": {
+    "model": {
+      "url": "https://raw.githubusercontent.com/Melting-Core-Studios/MCS_Education_Resources/refs/heads/main/NASA_Data/models/asteroid_eros.glb",
+      "credit": "MCS Education curated 3D asset (existing repository)",
+      "source": "https://science.nasa.gov/deep-space-exploration/",
+      "scale": 1,
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "ephemeris": {
+    "mode": "static-feed",
+    "manifestUrl": "https://raw.githubusercontent.com/Melting-Core-Studios/MCS_Education_Resources/refs/heads/main/NASA_Data/events_in_our_solar_system/output/eros/manifest.json",
+    "probeDatasetId": "eros_1d",
+    "hiDatasetIds": [],
+    "center": "solar-system-barycenter",
+    "trail": {
+      "enabled": true
+    }
+  },
+  "timeline": {
+    "summary": "",
+    "stages": [
+      {
+        "name": "Heliocentric orbit",
+        "whenUtc": "AUTO_FROM_DATA_START",
+        "text": "Follow the asteroid itself, rather than the spacecraft.",
+        "media": []
+      },
+      {
+        "name": "NEAR enters orbit",
+        "whenUtc": "2000-02-14T00:00:00Z",
+        "text": "NEAR Shoemaker became the first spacecraft to orbit an asteroid.",
+        "media": []
+      },
+      {
+        "name": "End of track",
+        "whenUtc": "AUTO_FROM_DATA_END",
+        "text": "End of the selected historical interval.",
+        "media": []
+      }
+    ]
+  }
+}

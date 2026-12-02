@@ -1,0 +1,67 @@
+{
+  "id": "new_horizons",
+  "title": "New Horizons",
+  "subtitle": "Pluto and the Kuiper Belt",
+  "type": "mission",
+  "assets": {
+    "model": {
+      "url": "https://raw.githubusercontent.com/Melting-Core-Studios/MCS_Education_Resources/refs/heads/main/NASA_Data/models/sattelite_new_horizons.glb",
+      "credit": "MCS Education curated 3D asset (existing repository)",
+      "source": "https://science.nasa.gov/mission/new-horizons/",
+      "scale": 1,
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "ephemeris": {
+    "mode": "static-feed",
+    "manifestUrl": "https://raw.githubusercontent.com/Melting-Core-Studios/MCS_Education_Resources/refs/heads/main/NASA_Data/events_in_our_solar_system/output/new_horizons/manifest.json",
+    "probeDatasetId": "new_horizons_1d",
+    "hiDatasetIds": [
+      "new_horizons_pluto_10m",
+      "new_horizons_arrokoth_10m"
+    ],
+    "center": "solar-system-barycenter",
+    "trail": {
+      "enabled": true
+    }
+  },
+  "timeline": {
+    "summary": "",
+    "stages": [
+      {
+        "name": "Departure",
+        "whenUtc": "AUTO_FROM_DATA_START",
+        "text": "Cruise after the January 19, 2006 launch.",
+        "media": []
+      },
+      {
+        "name": "Jupiter gravity assist",
+        "whenUtc": "2007-02-28T00:00:00Z",
+        "text": "Jupiter accelerated the spacecraft toward Pluto.",
+        "media": []
+      },
+      {
+        "name": "Pluto flyby",
+        "whenUtc": "2015-07-14T00:00:00Z",
+        "text": "The first close exploration of Pluto and its moons.",
+        "media": []
+      },
+      {
+        "name": "Arrokoth flyby",
+        "whenUtc": "2019-01-01T00:00:00Z",
+        "text": "New Horizons explored the contact binary Arrokoth.",
+        "media": []
+      },
+      {
+        "name": "Kuiper Belt cruise",
+        "whenUtc": "AUTO_FROM_DATA_END",
+        "text": "End of the selected historical interval.",
+        "media": []
+      }
+    ]
+  }
+}

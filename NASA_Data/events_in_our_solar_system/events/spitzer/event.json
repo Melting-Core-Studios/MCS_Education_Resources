@@ -1,0 +1,58 @@
+{
+  "id": "spitzer",
+  "title": "Spitzer Space Telescope",
+  "subtitle": "Infrared observatory in an Earth-trailing orbit",
+  "type": "mission",
+  "assets": {
+    "model": {
+      "url": "https://raw.githubusercontent.com/Melting-Core-Studios/MCS_Education_Resources/refs/heads/main/NASA_Data/models/telescope_spitzer.glb",
+      "credit": "MCS Education curated 3D asset (existing repository)",
+      "source": "https://science.nasa.gov/mission/spitzer/",
+      "scale": 1,
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "ephemeris": {
+    "mode": "static-feed",
+    "manifestUrl": "https://raw.githubusercontent.com/Melting-Core-Studios/MCS_Education_Resources/refs/heads/main/NASA_Data/events_in_our_solar_system/output/spitzer/manifest.json",
+    "probeDatasetId": "spitzer_1d",
+    "hiDatasetIds": [],
+    "center": "solar-system-barycenter",
+    "trail": {
+      "enabled": true
+    }
+  },
+  "timeline": {
+    "summary": "",
+    "stages": [
+      {
+        "name": "Early cruise",
+        "whenUtc": "AUTO_FROM_DATA_START",
+        "text": "Launched on August 25, 2003, the observatory entered a heliocentric Earth-trailing orbit.",
+        "media": []
+      },
+      {
+        "name": "Warm mission",
+        "whenUtc": "2009-07-01T00:00:00Z",
+        "text": "After its cryogenic coolant was exhausted in 2009, Spitzer continued infrared observations. This stage marks the mid-2009 transition period.",
+        "media": []
+      },
+      {
+        "name": "Mission end",
+        "whenUtc": "2020-01-30T00:00:00Z",
+        "text": "NASA decommissioned the observatory.",
+        "media": []
+      },
+      {
+        "name": "End of track",
+        "whenUtc": "AUTO_FROM_DATA_END",
+        "text": "End of the selected ephemeris interval.",
+        "media": []
+      }
+    ]
+  }
+}
