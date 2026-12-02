@@ -1,6 +1,13 @@
 name: Synchronize reviewed NASA models
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'NASA_Data/manifests/model_sources.json'
+      - 'scripts/sync-models.mjs'
+      - 'scripts/sync-models.test.mjs'
+      - '.github/workflows/sync-models.yml'
   schedule:
     - cron: '27 4 * * 1'
 permissions:
