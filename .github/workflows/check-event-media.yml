@@ -1,0 +1,21 @@
+name: Verify event media
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'NASA_Data/events_in_our_solar_system/events/**/event.json'
+      - 'scripts/check-event-media.mjs'
+      - '.github/workflows/check-event-media.yml'
+permissions:
+  contents: read
+jobs:
+  media:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node scripts/check-event-media.mjs
