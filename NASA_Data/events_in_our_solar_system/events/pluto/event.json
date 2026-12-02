@@ -33,20 +33,49 @@
         "name": "Heliocentric orbit",
         "whenUtc": "AUTO_FROM_DATA_START",
         "text": "Follow Pluto during the New Horizons encounter year.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia19/pia19857/PIA19857.jpg",
+            "caption": "Pluto in true color, reconstructed from New Horizons observations",
+            "credit": "NASA/JHUAPL/SwRI",
+            "source": "https://science.nasa.gov/photojournal/pluto-in-true-color/"
+          }
+        ]
       },
       {
         "name": "New Horizons flyby",
         "whenUtc": "2015-07-14T00:00:00Z",
         "text": "The spacecraft explored the Pluto system for the first time.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia19/pia19857/PIA19857.jpg",
+            "caption": "Pluto in true color, reconstructed from New Horizons observations",
+            "credit": "NASA/JHUAPL/SwRI",
+            "source": "https://science.nasa.gov/photojournal/pluto-in-true-color/"
+          }
+        ]
       },
       {
         "name": "End of track",
         "whenUtc": "AUTO_FROM_DATA_END",
         "text": "End of the selected historical interval.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia19/pia19857/PIA19857.jpg",
+            "caption": "Pluto in true color, reconstructed from New Horizons observations",
+            "credit": "NASA/JHUAPL/SwRI",
+            "source": "https://science.nasa.gov/photojournal/pluto-in-true-color/"
+          }
+        ]
       }
     ]
-  }
+  },
+  "media": [
+    {
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia19/pia19857/PIA19857.jpg",
+      "caption": "Pluto in true color, reconstructed from New Horizons observations",
+      "credit": "NASA/JHUAPL/SwRI",
+      "source": "https://science.nasa.gov/photojournal/pluto-in-true-color/"
+    }
+  ]
 }
