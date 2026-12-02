@@ -1,0 +1,14 @@
+{
+  "schema": "mcs-model-sources-v1",
+  "models": [
+    {
+      "id": "europa_clipper",
+      "source": "https://assets.science.nasa.gov/content/dam/science/missions/europa-clipper/3d/clipper_spacecraft.glb",
+      "sourcePage": "https://science.nasa.gov/missions/europa-clipper/europa-clipper-resources/europa-clipper-downloadable-3d-model/",
+      "credit": "NASA / Europa Clipper Team",
+      "rights": "NASA 3D Resources; review applicable NASA media usage guidelines and any third-party credits before redistribution",
+      "file": "europa_clipper.glb",
+      "maxBytes": 60000000
+    }
+  ]
+}
