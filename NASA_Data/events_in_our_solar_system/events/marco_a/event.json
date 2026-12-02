@@ -35,20 +35,49 @@
         "name": "Interplanetary cruise",
         "whenUtc": "AUTO_FROM_DATA_START",
         "text": "Launched with InSight on May 5, 2018.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia22/pia22742/PIA22742.jpg",
+            "caption": "MarCO-B's October 2018 image of Mars; mission reference photograph",
+            "credit": "NASA/JPL-Caltech",
+            "source": "https://science.nasa.gov/photojournal/first-image-of-mars-from-a-cubesat/"
+          }
+        ]
       },
       {
         "name": "Mars flyby",
         "whenUtc": "2018-11-26T00:00:00Z",
         "text": "The CubeSat flew past Mars and relayed InSight landing data.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia22/pia22742/PIA22742.jpg",
+            "caption": "MarCO-B's October 2018 image of Mars; mission reference photograph",
+            "credit": "NASA/JPL-Caltech",
+            "source": "https://science.nasa.gov/photojournal/first-image-of-mars-from-a-cubesat/"
+          }
+        ]
       },
       {
         "name": "Post-flyby cruise",
         "whenUtc": "AUTO_FROM_DATA_END",
         "text": "End of the selected historical trajectory.",
-        "media": []
+        "media": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia22/pia22742/PIA22742.jpg",
+            "caption": "MarCO-B's October 2018 image of Mars; mission reference photograph",
+            "credit": "NASA/JPL-Caltech",
+            "source": "https://science.nasa.gov/photojournal/first-image-of-mars-from-a-cubesat/"
+          }
+        ]
       }
     ]
-  }
+  },
+  "media": [
+    {
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia22/pia22742/PIA22742.jpg",
+      "caption": "MarCO-B's October 2018 image of Mars; mission reference photograph",
+      "credit": "NASA/JPL-Caltech",
+      "source": "https://science.nasa.gov/photojournal/first-image-of-mars-from-a-cubesat/"
+    }
+  ]
 }
