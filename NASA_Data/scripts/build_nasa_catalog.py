@@ -386,7 +386,7 @@ def enrich_multi_star_positions(systems, session):
             # Independent inverse parallaxes are unreliable for close binaries.
             # Only publish explicitly labelled astrometric estimates, not orbital elements.
             if ra is not None and dec is not None and plx is not None and plx > 0 and err is not None and err > 0 and plx/err >= 10:
-                return cart_au_from_radec_dist(ra,dec,1000/plx)
+                return (cart_au_from_radec_dist(ra,dec,1000/plx), AU_PER_PC*1000*err/(plx*plx))
             return None
         origin = measured(primary)
         if origin is not None:
@@ -399,8 +399,12 @@ def enrich_multi_star_positions(systems, session):
                 p = measured(star)
                 if p is None:
                     continue
-                rel = [p[k]-origin[k] for k in range(3)]
-                if all(math.isfinite(v) for v in rel):
+                rel = [p[0][k]-origin[0][k] for k in range(3)]
+                uncertainty = math.hypot(p[1],origin[1])
+                # Independent parallaxes cannot resolve the radial separation of many tight binaries.
+                # Refuse to publish a precise-looking 3D position when uncertainty dominates.
+                star["relativeDistanceUncertaintyAU"] = uncertainty
+                if all(math.isfinite(v) for v in rel) and math.hypot(*rel) >= 3*uncertainty:
                     star["posAU"] = rel
                     star["positionSource"] = "Gaia DR3 inverse-parallax estimate"
                     any_other = True
