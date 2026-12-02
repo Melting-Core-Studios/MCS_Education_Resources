@@ -33,20 +33,49 @@
         "name": "Heliocentric orbit",
         "whenUtc": "AUTO_FROM_DATA_START",
         "text": "Follow the asteroid itself during the Hayabusa mission period.",
-        "media": []
+        "media": [
+          {
+            "url": "https://apod.nasa.gov/apod/image/0606/itokawa_hayabusa_big.jpg",
+            "caption": "Itokawa photographed by Hayabusa (mission reference image)",
+            "credit": "JAXA/ISAS",
+            "source": "https://science.nasa.gov/image-article/apod-2026-june-30-unusually-smooth-sections-of-asteroid-itokawa/"
+          }
+        ]
       },
       {
         "name": "Hayabusa sample return",
         "whenUtc": "2010-06-13T00:00:00Z",
         "text": "Hayabusa returned material collected from Itokawa to Earth.",
-        "media": []
+        "media": [
+          {
+            "url": "https://apod.nasa.gov/apod/image/0606/itokawa_hayabusa_big.jpg",
+            "caption": "Itokawa photographed by Hayabusa (mission reference image)",
+            "credit": "JAXA/ISAS",
+            "source": "https://science.nasa.gov/image-article/apod-2026-june-30-unusually-smooth-sections-of-asteroid-itokawa/"
+          }
+        ]
       },
       {
         "name": "End of track",
         "whenUtc": "AUTO_FROM_DATA_END",
         "text": "End of the selected historical interval.",
-        "media": []
+        "media": [
+          {
+            "url": "https://apod.nasa.gov/apod/image/0606/itokawa_hayabusa_big.jpg",
+            "caption": "Itokawa photographed by Hayabusa (mission reference image)",
+            "credit": "JAXA/ISAS",
+            "source": "https://science.nasa.gov/image-article/apod-2026-june-30-unusually-smooth-sections-of-asteroid-itokawa/"
+          }
+        ]
       }
     ]
-  }
+  },
+  "media": [
+    {
+      "url": "https://apod.nasa.gov/apod/image/0606/itokawa_hayabusa_big.jpg",
+      "caption": "Itokawa photographed by Hayabusa (mission reference image)",
+      "credit": "JAXA/ISAS",
+      "source": "https://science.nasa.gov/image-article/apod-2026-june-30-unusually-smooth-sections-of-asteroid-itokawa/"
+    }
+  ]
 }
