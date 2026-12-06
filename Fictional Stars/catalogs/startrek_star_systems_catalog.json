@@ -2,14 +2,14 @@
   "meta": {
     "franchise": "Star Trek",
     "source": "Memory Alpha (MediaWiki Action API)",
-    "generatedAt": "2026-11-22T11:18:47+00:00",
+    "generatedAt": "2026-12-06T11:50:42+00:00",
     "planetEnrichment": {
       "enabled": true,
-      "bodyPages": 12826,
+      "bodyPages": 12831,
       "wikitextFetched": true,
       "categoryHintsUsed": false,
       "attached": 0,
-      "unassigned": 12826,
+      "unassigned": 12831,
       "createdSystemsFromBodies": 0
     }
   },
@@ -645,6 +645,18 @@
       "stars": [
         {
           "name": "40 Eridani C primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "40 Eridani system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "40 Eridani system primary",
           "type": "star"
         }
       ],
@@ -1377,18 +1389,6 @@
       "stars": [
         {
           "name": "A Tale of Two Cities primary",
-          "type": "star"
-        }
-      ],
-      "planets": []
-    },
-    {
-      "name": "A Woman Holding a Balance",
-      "category": "Single",
-      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
-      "stars": [
-        {
-          "name": "A Woman Holding a Balance primary",
           "type": "star"
         }
       ],
@@ -4407,6 +4407,18 @@
       "planets": []
     },
     {
+      "name": "Alcor",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Alcor primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Alcor system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -4881,6 +4893,18 @@
       "stars": [
         {
           "name": "Algira primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Algol",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Algol primary",
           "type": "star"
         }
       ],
@@ -5523,6 +5547,18 @@
       "planets": []
     },
     {
+      "name": "Alpha Centauri system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Alpha Centauri system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Alpha Chamaeleontis",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -5613,6 +5649,18 @@
       "stars": [
         {
           "name": "Alpha Cygni primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Alpha Cygni system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Alpha Cygni system primary",
           "type": "star"
         }
       ],
@@ -5739,12 +5787,12 @@
       "planets": []
     },
     {
-      "name": "Alpha Lupi",
+      "name": "Alpha Leporis",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
       "stars": [
         {
-          "name": "Alpha Lupi primary",
+          "name": "Alpha Leporis primary",
           "type": "star"
         }
       ],
@@ -5757,6 +5805,18 @@
       "stars": [
         {
           "name": "Alpha Lyrae primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Alpha Majoris",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Alpha Majoris primary",
           "type": "star"
         }
       ],
@@ -5967,6 +6027,18 @@
       "planets": []
     },
     {
+      "name": "Alpha Scorpii",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Alpha Scorpii primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Alpha Serpentis",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -6045,6 +6117,18 @@
       "stars": [
         {
           "name": "Alpha Ursae Majoris primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Alpha Ursae Minoris",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Alpha Ursae Minoris primary",
           "type": "star"
         }
       ],
@@ -6141,6 +6225,18 @@
       "stars": [
         {
           "name": "Alshain system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Altair",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Altair primary",
           "type": "star"
         }
       ],
@@ -7299,6 +7395,18 @@
       "planets": []
     },
     {
+      "name": "Aneto",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Aneto primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Aneto system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -7671,12 +7779,12 @@
       "planets": []
     },
     {
-      "name": "Antares (star)",
+      "name": "Antares system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
       "stars": [
         {
-          "name": "Antares (star) primary",
+          "name": "Antares system primary",
           "type": "star"
         }
       ],
@@ -8337,6 +8445,18 @@
       "stars": [
         {
           "name": "Arc Radio Laboratories primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Arcadian star system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Arcadian star system primary",
           "type": "star"
         }
       ],
@@ -10935,6 +11055,30 @@
       "planets": []
     },
     {
+      "name": "Bajor system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Bajor system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Bajoran star system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Bajoran star system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Bajoran system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -11697,6 +11841,18 @@
       "stars": [
         {
           "name": "Barolia primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Barradas",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Barradas primary",
           "type": "star"
         }
       ],
@@ -13095,6 +13251,30 @@
       "planets": []
     },
     {
+      "name": "Berengaria",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Berengaria primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Berengaria system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Berengaria system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Berengarius system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -13443,12 +13623,36 @@
       "planets": []
     },
     {
+      "name": "Beta Aurigae",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Beta Aurigae primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Beta Aurigae binary system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
       "stars": [
         {
           "name": "Beta Aurigae binary system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Beta Aurigae system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Beta Aurigae system primary",
           "type": "star"
         }
       ],
@@ -14205,6 +14409,18 @@
       "stars": [
         {
           "name": "Beta Zeta primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Betelgeuse system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Betelgeuse system primary",
           "type": "star"
         }
       ],
@@ -17763,6 +17979,18 @@
       "planets": []
     },
     {
+      "name": "Bynar system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Bynar system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Byrne",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -19359,6 +19587,18 @@
       "planets": []
     },
     {
+      "name": "Capella system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Capella system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Caper",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -20367,6 +20607,18 @@
       "planets": []
     },
     {
+      "name": "Cazanjian's Star",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Cazanjian's Star primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "CBRE",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -20643,6 +20895,18 @@
       "planets": []
     },
     {
+      "name": "Cestus",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Cestus primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Cestus system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -20685,6 +20949,18 @@
       "stars": [
         {
           "name": "Ceti Alpha star system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Ceti Alpha system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Ceti Alpha system primary",
           "type": "star"
         }
       ],
@@ -22479,6 +22755,18 @@
       "planets": []
     },
     {
+      "name": "Chin'toka",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Chin'toka primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Chin'toka system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -22557,6 +22845,18 @@
       "stars": [
         {
           "name": "Chinese language primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Chintoka",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Chintoka primary",
           "type": "star"
         }
       ],
@@ -23739,6 +24039,18 @@
       "planets": []
     },
     {
+      "name": "Clarus system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Clarus system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Class 2 claustrophobia",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -24273,18 +24585,6 @@
       "stars": [
         {
           "name": "Cold Station 12 personnel primary",
-          "type": "star"
-        }
-      ],
-      "planets": []
-    },
-    {
-      "name": "Cold War",
-      "category": "Single",
-      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
-      "stars": [
-        {
-          "name": "Cold War primary",
           "type": "star"
         }
       ],
@@ -26223,6 +26523,18 @@
       "planets": []
     },
     {
+      "name": "Crowley's Star",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Crowley's Star primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Crown (manufacturer)",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -26841,6 +27153,18 @@
       "stars": [
         {
           "name": "Curzon Dax primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Cushman Truckster",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Cushman Truckster primary",
           "type": "star"
         }
       ],
@@ -29727,6 +30051,18 @@
       "planets": []
     },
     {
+      "name": "Delos",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Delos primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Delos system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -29745,6 +30081,18 @@
       "stars": [
         {
           "name": "Delphi primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Delphi Ardu",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Delphi Ardu primary",
           "type": "star"
         }
       ],
@@ -30303,6 +30651,18 @@
       "planets": []
     },
     {
+      "name": "Denobula Triaxa",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Denobula Triaxa primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Denobula Triaxa system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -30705,6 +31065,18 @@
       "stars": [
         {
           "name": "Devos primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Devron",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Devron primary",
           "type": "star"
         }
       ],
@@ -31923,6 +32295,18 @@
       "planets": []
     },
     {
+      "name": "Dorala",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Dorala primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Dorala system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -32463,6 +32847,18 @@
       "planets": []
     },
     {
+      "name": "Dramian star system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Dramian star system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Draygo",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -32535,6 +32931,18 @@
       "planets": []
     },
     {
+      "name": "Dreon",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Dreon primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Dreon system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -32565,6 +32973,18 @@
       "stars": [
         {
           "name": "Drew Prachett primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Drexler's Star",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Drexler's Star primary",
           "type": "star"
         }
       ],
@@ -33723,12 +34143,36 @@
       "planets": []
     },
     {
+      "name": "Earth system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Earth system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Earth Then and Now",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
       "stars": [
         {
           "name": "Earth Then and Now primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Earth's system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Earth's system primary",
           "type": "star"
         }
       ],
@@ -34575,6 +35019,18 @@
       "planets": []
     },
     {
+      "name": "El-Adrel",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "El-Adrel primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "El-Adrel system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -35217,6 +35673,18 @@
       "stars": [
         {
           "name": "Endeavour (OV-105) primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Endicor",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Endicor primary",
           "type": "star"
         }
       ],
@@ -42111,6 +42579,18 @@
       "planets": []
     },
     {
+      "name": "Gamma Hydra system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Gamma Hydra system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Gamma Hydrae",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -46761,6 +47241,18 @@
       "stars": [
         {
           "name": "Hakton system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Halee",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Halee primary",
           "type": "star"
         }
       ],
@@ -52551,6 +53043,18 @@
       "planets": []
     },
     {
+      "name": "Ithaxus",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Ithaxus primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Itzaamatul",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -52797,6 +53301,18 @@
       "stars": [
         {
           "name": "J'Dan primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "J-25 system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "J-25 system primary",
           "type": "star"
         }
       ],
@@ -58899,6 +59415,18 @@
       "planets": []
     },
     {
+      "name": "Kabrel",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Kabrel primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Kabrel system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -59007,12 +59535,12 @@
       "planets": []
     },
     {
-      "name": "Kalla system",
+      "name": "Kalla System",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
       "stars": [
         {
-          "name": "Kalla system primary",
+          "name": "Kalla System primary",
           "type": "star"
         }
       ],
@@ -61587,6 +62115,18 @@
       "planets": []
     },
     {
+      "name": "Kolarus system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Kolarus system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Kolopak",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -62403,6 +62943,30 @@
       "planets": []
     },
     {
+      "name": "L-370",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "L-370 primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "L-374",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "L-374 primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "L. Blaine Hammond",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -62931,12 +63495,12 @@
       "planets": []
     },
     {
-      "name": "Laap System",
+      "name": "Laap system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
       "stars": [
         {
-          "name": "Laap System primary",
+          "name": "Laap system primary",
           "type": "star"
         }
       ],
@@ -64995,6 +65559,18 @@
       "planets": []
     },
     {
+      "name": "Lin's Star",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Lin's Star primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Lincoln",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -65955,6 +66531,18 @@
       "planets": []
     },
     {
+      "name": "Lori's Star",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Lori's Star primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Lorian",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -66567,12 +67155,12 @@
       "planets": []
     },
     {
-      "name": "Luyten's Star",
+      "name": "Luyten's Star system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
       "stars": [
         {
-          "name": "Luyten's Star primary",
+          "name": "Luyten's Star system primary",
           "type": "star"
         }
       ],
@@ -66693,6 +67281,18 @@
       "stars": [
         {
           "name": "Lyshan system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Lysia system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Lysia system primary",
           "type": "star"
         }
       ],
@@ -67743,6 +68343,18 @@
       "planets": []
     },
     {
+      "name": "M24 Alpha",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "M24 Alpha primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "M24 Alpha system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -68193,6 +68805,18 @@
       "stars": [
         {
           "name": "Magnus primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Mah Bu",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Mah Bu primary",
           "type": "star"
         }
       ],
@@ -70659,6 +71283,18 @@
       "planets": []
     },
     {
+      "name": "Maxia Zeta system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Maxia Zeta system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Maximilian Forrest",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -71097,6 +71733,18 @@
       "stars": [
         {
           "name": "McKnight primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "McKnight's Star",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "McKnight's Star primary",
           "type": "star"
         }
       ],
@@ -72927,6 +73575,18 @@
       "planets": []
     },
     {
+      "name": "Minarian system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Minarian system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Mindy C. Long",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -73089,6 +73749,18 @@
       "stars": [
         {
           "name": "Mira Antlia system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Mira Antliae system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Mira Antliae system primary",
           "type": "star"
         }
       ],
@@ -76419,6 +77091,18 @@
       "planets": []
     },
     {
+      "name": "Nel system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Nel system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Nell Chilton",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -76587,12 +77271,36 @@
       "planets": []
     },
     {
+      "name": "Nequencia",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Nequencia primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Nequencia Alpha system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
       "stars": [
         {
           "name": "Nequencia Alpha system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Nequencia system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Nequencia system primary",
           "type": "star"
         }
       ],
@@ -78423,6 +79131,18 @@
       "planets": []
     },
     {
+      "name": "Nyria",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Nyria primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Nyrian system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -79623,6 +80343,18 @@
       "planets": []
     },
     {
+      "name": "Olmerak",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Olmerak primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Olmerak system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -79731,6 +80463,18 @@
       "planets": []
     },
     {
+      "name": "Omega Fornacis",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Omega Fornacis primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Omega Leonis",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -79749,6 +80493,18 @@
       "stars": [
         {
           "name": "Omega Piscium primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Omega Sagitta",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Omega Sagitta primary",
           "type": "star"
         }
       ],
@@ -81531,12 +82287,36 @@
       "planets": []
     },
     {
+      "name": "Pallas 14",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Pallas 14 primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Pallas 14 system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
       "stars": [
         {
           "name": "Pallas 14 system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Pallas XIV",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Pallas XIV primary",
           "type": "star"
         }
       ],
@@ -82839,6 +83619,18 @@
       "planets": []
     },
     {
+      "name": "Pegos Minor",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Pegos Minor primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Pegos Minor system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -82869,6 +83661,18 @@
       "stars": [
         {
           "name": "Peliar system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Peliar Zel",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Peliar Zel primary",
           "type": "star"
         }
       ],
@@ -83001,6 +83805,18 @@
       "stars": [
         {
           "name": "Pensacola primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Pentarus",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Pentarus primary",
           "type": "star"
         }
       ],
@@ -83571,12 +84387,36 @@
       "planets": []
     },
     {
+      "name": "Pflug's Star",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Pflug's Star primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "PHALCON",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
       "stars": [
         {
           "name": "PHALCON primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Pheben",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Pheben primary",
           "type": "star"
         }
       ],
@@ -83625,6 +84465,18 @@
       "stars": [
         {
           "name": "Phi primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Phi Puma",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Phi Puma primary",
           "type": "star"
         }
       ],
@@ -84951,6 +85803,18 @@
       "planets": []
     },
     {
+      "name": "Pollux system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Pollux system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Polynesian",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -85563,18 +86427,6 @@
       "planets": []
     },
     {
-      "name": "Powell & Mason",
-      "category": "Single",
-      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
-      "stars": [
-        {
-          "name": "Powell & Mason primary",
-          "type": "star"
-        }
-      ],
-      "planets": []
-    },
-    {
       "name": "Powell Street",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -86085,6 +86937,18 @@
       "stars": [
         {
           "name": "Proxima Centauri primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Proxima Centauri system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Proxima Centauri system primary",
           "type": "star"
         }
       ],
@@ -88131,12 +88995,36 @@
       "planets": []
     },
     {
+      "name": "Ramatis",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Ramatis primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Ramatis star system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
       "stars": [
         {
           "name": "Ramatis star system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Ramatis system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Ramatis system primary",
           "type": "star"
         }
       ],
@@ -89097,6 +89985,18 @@
       "stars": [
         {
           "name": "Regulon system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Regulus system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Regulus system primary",
           "type": "star"
         }
       ],
@@ -92547,6 +93447,18 @@
       "planets": []
     },
     {
+      "name": "Rura Penthe system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Rura Penthe system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Russ",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -94671,6 +95583,18 @@
       "planets": []
     },
     {
+      "name": "Sandy's Star",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Sandy's Star primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Sangre del Mumiaazteca",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -95001,6 +95925,18 @@
       "stars": [
         {
           "name": "Saru (mirror) primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Sasgen's Star",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Sasgen's Star primary",
           "type": "star"
         }
       ],
@@ -96075,6 +97011,18 @@
       "planets": []
     },
     {
+      "name": "Septimus (system)",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Septimus (system) primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Septimus system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -96261,6 +97209,18 @@
       "stars": [
         {
           "name": "Setina primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Setlik",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Setlik primary",
           "type": "star"
         }
       ],
@@ -97665,6 +98625,18 @@
       "stars": [
         {
           "name": "Sirius primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Sirius system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Sirius system primary",
           "type": "star"
         }
       ],
@@ -103899,6 +104871,18 @@
       "planets": []
     },
     {
+      "name": "System C-111",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "System C-111 primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "System D43119",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -105183,6 +106167,18 @@
       "planets": []
     },
     {
+      "name": "Talar",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Talar primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Talar system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -105249,6 +106245,18 @@
       "stars": [
         {
           "name": "Tallonian system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Talos",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Talos primary",
           "type": "star"
         }
       ],
@@ -105669,6 +106677,18 @@
       "stars": [
         {
           "name": "Tasmania primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Tathwell's Star",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Tathwell's Star primary",
           "type": "star"
         }
       ],
@@ -106659,6 +107679,30 @@
       "planets": []
     },
     {
+      "name": "Terran solar system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Terran solar system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Terran system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Terran system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Terrasphere 8 personnel",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -106881,6 +107925,18 @@
       "stars": [
         {
           "name": "Texas primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Tezaar system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Tezaar system primary",
           "type": "star"
         }
       ],
@@ -112838,9 +113894,6 @@
           "name": "A Tale of Two Cities"
         },
         {
-          "name": "A Woman Holding a Balance"
-        },
-        {
           "name": "A Wrinkle in Space"
         },
         {
@@ -114431,6 +115484,9 @@
           "name": "Antares class (carrier)"
         },
         {
+          "name": "Antares Minor"
+        },
+        {
           "name": "Antede III"
         },
         {
@@ -115521,6 +116577,9 @@
         },
         {
           "name": "Bajoran earring"
+        },
+        {
+          "name": "Bajoran emblem"
         },
         {
           "name": "Bajoran Executive Committee"
@@ -119522,9 +120581,6 @@
           "name": "Cold Station 12 personnel"
         },
         {
-          "name": "Cold War"
-        },
-        {
           "name": "Cole"
         },
         {
@@ -120195,6 +121251,9 @@
         },
         {
           "name": "Curzon Dax"
+        },
+        {
+          "name": "Cushman Truckster"
         },
         {
           "name": "Customs inspection"
@@ -123860,6 +124919,9 @@
           "name": "Fladung Bottling Works"
         },
         {
+          "name": "Flag of Bajor"
+        },
+        {
           "name": "Flag of Betazed"
         },
         {
@@ -123881,10 +124943,19 @@
           "name": "Flag of Texas"
         },
         {
+          "name": "Flag of the Klingon Empire"
+        },
+        {
           "name": "Flag of the Netherlands"
         },
         {
           "name": "Flag of the Republic of Texas"
+        },
+        {
+          "name": "Flag of the Romulan Free State"
+        },
+        {
+          "name": "Flag of the Romulan Star Empire"
         },
         {
           "name": "Flag of the United States of America"
@@ -138929,9 +140000,6 @@
           "name": "Poutine"
         },
         {
-          "name": "Powell & Mason"
-        },
-        {
           "name": "Powell Street"
         },
         {
@@ -140823,6 +141891,9 @@
         },
         {
           "name": "Romulan drone ship"
+        },
+        {
+          "name": "Romulan emblem"
         },
         {
           "name": "Romulan flagship"
@@ -147554,7 +148625,7 @@
           "name": "Tycho IV"
         },
         {
-          "name": "Tychus (planet)"
+          "name": "Tychus"
         },
         {
           "name": "Tychus-B"
@@ -150089,9 +151160,6 @@
           "name": "Wells Fargo"
         },
         {
-          "name": "Wells Fargo Bank"
-        },
-        {
           "name": "Wells Fargo Center"
         },
         {
@@ -150459,6 +151527,9 @@
         },
         {
           "name": "Wolof"
+        },
+        {
+          "name": "Woman Holding a Balance"
         },
         {
           "name": "Women in an Interior"
@@ -151144,6 +152215,18 @@
       "stars": [
         {
           "name": "Undue Influence primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Unefra",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Unefra primary",
           "type": "star"
         }
       ],
@@ -152728,6 +153811,18 @@
       "stars": [
         {
           "name": "Unnamed Y class starships primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Unroth",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Unroth primary",
           "type": "star"
         }
       ],
@@ -154750,6 +155845,18 @@
       "planets": []
     },
     {
+      "name": "Ux-Mal star system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Ux-Mal star system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "V'Rel",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -154912,6 +156019,18 @@
       "stars": [
         {
           "name": "Vaarza primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Vacca system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Vacca system primary",
           "type": "star"
         }
       ],
@@ -155176,6 +156295,18 @@
       "stars": [
         {
           "name": "Vanden primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Vandor",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Vandor primary",
           "type": "star"
         }
       ],
@@ -157726,18 +158857,6 @@
       "planets": []
     },
     {
-      "name": "Wells Fargo Bank",
-      "category": "Single",
-      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
-      "stars": [
-        {
-          "name": "Wells Fargo Bank primary",
-          "type": "star"
-        }
-      ],
-      "planets": []
-    },
-    {
       "name": "Wells Fargo Center",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -159166,6 +160285,18 @@
       "planets": []
     },
     {
+      "name": "Woman Holding a Balance",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Woman Holding a Balance primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Women in an Interior",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -159814,6 +160945,30 @@
       "planets": []
     },
     {
+      "name": "Xi Herculis",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Xi Herculis primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Xi Hydrae",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Xi Hydrae primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Xi Ophiuchi",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -159832,6 +160987,18 @@
       "stars": [
         {
           "name": "Xi Pegasi primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Xi Serpentis",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Xi Serpentis primary",
           "type": "star"
         }
       ],
@@ -160606,6 +161773,18 @@
       "planets": []
     },
     {
+      "name": "Zalda system",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Zalda system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Zan",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -160870,6 +162049,18 @@
       "planets": []
     },
     {
+      "name": "Zeta Eridani",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Zeta Eridani primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Zeta Fornacis",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -160906,6 +162097,18 @@
       "planets": []
     },
     {
+      "name": "Zeta Leporis",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Zeta Leporis primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Zeta Lupi",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -160924,6 +162127,18 @@
       "stars": [
         {
           "name": "Zeta Microscopii primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Zeta Orionis",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Zeta Orionis primary",
           "type": "star"
         }
       ],

@@ -2,15 +2,15 @@
   "meta": {
     "franchise": "Star Wars",
     "source": "Wookieepedia (MediaWiki Action API)",
-    "generatedAt": "2026-11-22T11:24:43+00:00",
+    "generatedAt": "2026-12-06T11:56:08+00:00",
     "planetEnrichment": {
       "enabled": true,
-      "bodyPages": 7256,
+      "bodyPages": 7251,
       "wikitextFetched": true,
       "categoryHintsUsed": true,
-      "attached": 6452,
-      "unassigned": 804,
-      "createdSystemsFromBodies": 33
+      "attached": 6453,
+      "unassigned": 798,
+      "createdSystemsFromBodies": 34
     },
     "includesMoons": true
   },
@@ -9562,7 +9562,7 @@
       ],
       "planets": [
         {
-          "name": "Atapap I"
+          "name": "Atapap One"
         }
       ]
     },
@@ -17501,7 +17501,7 @@
       ],
       "planets": [
         {
-          "name": "Bomis Koori IV"
+          "name": "Bomis Koori IV/Legends"
         }
       ]
     },
@@ -28416,7 +28416,7 @@
       ],
       "planets": [
         {
-          "name": "Corfai"
+          "name": "Corfai/Legends"
         }
       ]
     },
@@ -51086,7 +51086,11 @@
           "type": "star"
         }
       ],
-      "planets": []
+      "planets": [
+        {
+          "name": "Unidentified moon (Gallo system)"
+        }
+      ]
     },
     {
       "name": "Galloa system",
@@ -66740,9 +66744,21 @@
       "planets": []
     },
     {
-      "name": "Janix's star system",
+      "name": "Janix star system",
       "category": "Single",
       "notes": "Auto-generated from Wookieepedia (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Janix star system primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Janix's star system",
+      "category": "Single",
+      "notes": "Created from body pages (derived system reference). Source: Wookieepedia (MediaWiki Action API).",
       "stars": [
         {
           "name": "Janix's star system primary",
@@ -139463,7 +139479,7 @@
           "name": "Tel II"
         },
         {
-          "name": "Tel III"
+          "name": "Tel III/Legends"
         },
         {
           "name": "Tel IV (Minor)"
@@ -150481,7 +150497,7 @@
           "name": "Sennoa"
         },
         {
-          "name": "Sentinel One"
+          "name": "Sentinel I"
         },
         {
           "name": "Serob 6"
@@ -151126,9 +151142,6 @@
           "name": "Unidentified planet (Jenna)"
         },
         {
-          "name": "Unidentified planet (Kenobi and Skywalker)"
-        },
-        {
           "name": "Unidentified planet (Kenobi)"
         },
         {
@@ -151172,9 +151185,6 @@
         },
         {
           "name": "Unidentified planet (New Academy for Space Pilots)"
-        },
-        {
-          "name": "Unidentified planet (Ngani Zho)"
         },
         {
           "name": "Unidentified planet (Nuso Esva's commanders)"
@@ -151276,9 +151286,6 @@
           "name": "Unidentified planet (Thrawn's exile)/Legends"
         },
         {
-          "name": "Unidentified planet (Unduli and Offee)"
-        },
-        {
           "name": "Unidentified planet (Vagaari pirate base)"
         },
         {
@@ -151306,9 +151313,6 @@
           "name": "Unidentified planet (Yoda's chaingun)"
         },
         {
-          "name": "Unidentified planet (Yoda's charge)"
-        },
-        {
           "name": "Unidentified planet (Younglings)"
         },
         {
@@ -151319,9 +151323,6 @@
         },
         {
           "name": "Unidentified purple planet"
-        },
-        {
-          "name": "Unidentified rainy planet (Clone Wars)"
         },
         {
           "name": "Unidentified rainy planet (Sith Empire)"
@@ -151346,9 +151347,6 @@
         },
         {
           "name": "Unidentified snowy planet"
-        },
-        {
-          "name": "Unidentified snowy planet (Clone Wars)"
         },
         {
           "name": "Unidentified snowy world"
