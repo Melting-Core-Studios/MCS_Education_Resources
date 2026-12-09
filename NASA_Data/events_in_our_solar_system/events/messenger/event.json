@@ -4,9 +4,15 @@
   "subtitle": "Mercury flybys and orbital science",
   "type": "mission",
   "category": "spacecraft",
-  "visualization": "position-marker",
+  "visualization": "model",
   "source": "https://science.nasa.gov/mission/messenger/",
-  "assets": {},
+  "assets": {
+    "model": {
+      "url": "NASA_Data/models/spacecraft_messenger.glb",
+      "source": "https://science.nasa.gov/3d-resources/mercury-surface-space-environment-geochemistry-and-ranging-messenger/",
+      "credit": "NASA 3D Resources"
+    }
+  },
   "ephemeris": {
     "mode": "static-feed",
     "manifestUrl": "https://raw.githubusercontent.com/Melting-Core-Studios/MCS_Education_Resources/refs/heads/main/NASA_Data/events_in_our_solar_system/output/messenger/manifest.json",

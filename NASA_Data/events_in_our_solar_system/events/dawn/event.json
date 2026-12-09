@@ -8,7 +8,7 @@
   "source": "https://science.nasa.gov/mission/dawn/",
   "assets": {
     "model": {
-      "url": "https://assets.science.nasa.gov/content/dam/science/cds/3d/resources/model/dawn/Dawn.glb",
+      "url": "NASA_Data/models/spacecraft_dawn.glb",
       "source": "https://science.nasa.gov/3d-resources/dawn/",
       "credit": "NASA/Brian E. Kumanchik"
     }

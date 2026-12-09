@@ -4,9 +4,15 @@
   "subtitle": "Comet rendezvous and Philae deployment",
   "type": "mission",
   "category": "spacecraft",
-  "visualization": "position-marker",
+  "visualization": "model",
   "source": "https://science.nasa.gov/mission/rosetta-philae/",
-  "assets": {},
+  "assets": {
+    "model": {
+      "url": "NASA_Data/models/spacecraft_rosetta.glb",
+      "source": "https://science.nasa.gov/3d-resources/rosetta/",
+      "credit": "NASA 3D Resources"
+    }
+  },
   "ephemeris": {
     "mode": "static-feed",
     "manifestUrl": "https://raw.githubusercontent.com/Melting-Core-Studios/MCS_Education_Resources/refs/heads/main/NASA_Data/events_in_our_solar_system/output/rosetta/manifest.json",
