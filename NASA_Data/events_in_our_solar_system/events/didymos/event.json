@@ -1,0 +1,43 @@
+{
+  "id": "didymos",
+  "title": "Asteroid (65803) Didymos",
+  "subtitle": "DART planetary-defence target system",
+  "type": "asteroid",
+  "category": "asteroids",
+  "visualization": "position-marker",
+  "source": "https://science.nasa.gov/solar-system/asteroids/didymos/",
+  "assets": {},
+  "ephemeris": {
+    "mode": "static-feed",
+    "manifestUrl": "https://raw.githubusercontent.com/Melting-Core-Studios/MCS_Education_Resources/refs/heads/main/NASA_Data/events_in_our_solar_system/output/didymos/manifest.json",
+    "probeDatasetId": "didymos_1d",
+    "hiDatasetIds": [],
+    "center": "solar-system-barycenter",
+    "trail": {
+      "enabled": true
+    }
+  },
+  "timeline": {
+    "summary": "",
+    "stages": [
+      {
+        "name": "Start of track",
+        "whenUtc": "AUTO_FROM_DATA_START",
+        "text": "Beginning of the selected JPL Horizons interval.",
+        "media": []
+      },
+      {
+        "name": "DART impact",
+        "whenUtc": "2022-09-26T00:00:00Z",
+        "text": "DART struck Didymos' small companion Dimorphos, altering its mutual orbit. This track follows the system around the Sun, not Dimorphos around Didymos.",
+        "media": []
+      },
+      {
+        "name": "End of track",
+        "whenUtc": "AUTO_FROM_DATA_END",
+        "text": "End of the selected interval, not necessarily the end of the object's journey.",
+        "media": []
+      }
+    ]
+  }
+}

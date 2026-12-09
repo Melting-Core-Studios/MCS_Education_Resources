@@ -1,0 +1,49 @@
+{
+  "id": "atlas_3i",
+  "title": "3I/ATLAS",
+  "subtitle": "Third confirmed interstellar object",
+  "type": "interstellar-comet",
+  "category": "interstellar",
+  "visualization": "position-marker",
+  "source": "https://science.nasa.gov/solar-system/comets/3i-atlas/3i-atlas-facts-and-faqs/",
+  "assets": {},
+  "ephemeris": {
+    "mode": "static-feed",
+    "manifestUrl": "https://raw.githubusercontent.com/Melting-Core-Studios/MCS_Education_Resources/refs/heads/main/NASA_Data/events_in_our_solar_system/output/atlas_3i/manifest.json",
+    "probeDatasetId": "atlas_3i_1d",
+    "hiDatasetIds": [],
+    "center": "solar-system-barycenter",
+    "trail": {
+      "enabled": true
+    }
+  },
+  "timeline": {
+    "summary": "",
+    "stages": [
+      {
+        "name": "Start of track",
+        "whenUtc": "AUTO_FROM_DATA_START",
+        "text": "Beginning of the selected JPL Horizons interval.",
+        "media": []
+      },
+      {
+        "name": "Discovery",
+        "whenUtc": "2025-07-01T00:00:00Z",
+        "text": "The ATLAS survey identified the interstellar comet.",
+        "media": []
+      },
+      {
+        "name": "Perihelion",
+        "whenUtc": "2025-10-30T00:00:00Z",
+        "text": "Closest solar approach was about 1.4 AU.",
+        "media": []
+      },
+      {
+        "name": "End of track",
+        "whenUtc": "AUTO_FROM_DATA_END",
+        "text": "End of the selected interval, not necessarily the end of the object's journey.",
+        "media": []
+      }
+    ]
+  }
+}

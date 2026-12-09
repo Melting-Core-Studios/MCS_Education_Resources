@@ -1,0 +1,55 @@
+{
+  "id": "eris",
+  "title": "Dwarf planet Eris",
+  "subtitle": "Distant dwarf planet with a highly inclined orbit",
+  "type": "dwarf-planet",
+  "category": "dwarf-planets",
+  "visualization": "model",
+  "source": "https://science.nasa.gov/dwarf-planets/eris/",
+  "assets": {
+    "model": {
+      "url": "https://raw.githubusercontent.com/Melting-Core-Studios/MCS_Education_Resources/refs/heads/main/NASA_Data/models/planet_eris.glb",
+      "credit": "MCS Education curated illustrative 3D asset (existing repository)",
+      "source": "https://science.nasa.gov/dwarf-planets/eris/",
+      "scale": 1,
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "ephemeris": {
+    "mode": "static-feed",
+    "manifestUrl": "https://raw.githubusercontent.com/Melting-Core-Studios/MCS_Education_Resources/refs/heads/main/NASA_Data/events_in_our_solar_system/output/eris/manifest.json",
+    "probeDatasetId": "eris_1d",
+    "hiDatasetIds": [],
+    "center": "solar-system-barycenter",
+    "trail": {
+      "enabled": true
+    }
+  },
+  "timeline": {
+    "summary": "",
+    "stages": [
+      {
+        "name": "Start of track",
+        "whenUtc": "AUTO_FROM_DATA_START",
+        "text": "Beginning of the selected JPL Horizons interval.",
+        "media": []
+      },
+      {
+        "name": "Outer Solar System",
+        "whenUtc": "2015-01-01T00:00:00Z",
+        "text": "Compare the distant object's position and slow motion with the giant planets. This interval covers only a fraction of its orbit.",
+        "media": []
+      },
+      {
+        "name": "End of track",
+        "whenUtc": "AUTO_FROM_DATA_END",
+        "text": "End of the selected interval, not necessarily the end of the object's journey.",
+        "media": []
+      }
+    ]
+  }
+}

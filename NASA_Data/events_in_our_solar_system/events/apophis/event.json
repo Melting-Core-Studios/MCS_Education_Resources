@@ -1,0 +1,45 @@
+{
+  "id": "apophis",
+  "title": "Asteroid (99942) Apophis",
+  "subtitle": "Predicted safe Earth flyby in 2029",
+  "type": "asteroid",
+  "category": "asteroids",
+  "visualization": "position-marker",
+  "source": "https://science.nasa.gov/solar-system/asteroids/apophis/",
+  "assets": {},
+  "ephemeris": {
+    "mode": "static-feed",
+    "manifestUrl": "https://raw.githubusercontent.com/Melting-Core-Studios/MCS_Education_Resources/refs/heads/main/NASA_Data/events_in_our_solar_system/output/apophis/manifest.json",
+    "probeDatasetId": "apophis_1d",
+    "hiDatasetIds": [
+      "apophis_earth_10m"
+    ],
+    "center": "solar-system-barycenter",
+    "trail": {
+      "enabled": true
+    }
+  },
+  "timeline": {
+    "summary": "",
+    "stages": [
+      {
+        "name": "Start of track",
+        "whenUtc": "AUTO_FROM_DATA_START",
+        "text": "Beginning of the selected JPL Horizons interval.",
+        "media": []
+      },
+      {
+        "name": "Predicted close approach",
+        "whenUtc": "2029-04-13T00:00:00Z",
+        "text": "Apophis is expected to pass safely near Earth. This is a forecast, not an observed event.",
+        "media": []
+      },
+      {
+        "name": "End of track",
+        "whenUtc": "AUTO_FROM_DATA_END",
+        "text": "End of the selected interval, not necessarily the end of the object's journey.",
+        "media": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "halley",
+  "title": "1P/Halley",
+  "subtitle": "The 1986 return of Halley's comet",
+  "type": "comet",
+  "category": "comets",
+  "visualization": "position-marker",
+  "source": "https://science.nasa.gov/solar-system/comets/1p-halley/",
+  "assets": {},
+  "ephemeris": {
+    "mode": "static-feed",
+    "manifestUrl": "https://raw.githubusercontent.com/Melting-Core-Studios/MCS_Education_Resources/refs/heads/main/NASA_Data/events_in_our_solar_system/output/halley/manifest.json",
+    "probeDatasetId": "halley_1d",
+    "hiDatasetIds": [],
+    "center": "solar-system-barycenter",
+    "trail": {
+      "enabled": true
+    }
+  },
+  "timeline": {
+    "summary": "",
+    "stages": [
+      {
+        "name": "Start of track",
+        "whenUtc": "AUTO_FROM_DATA_START",
+        "text": "Beginning of the selected JPL Horizons interval.",
+        "media": []
+      },
+      {
+        "name": "Perihelion",
+        "whenUtc": "1986-02-09T00:00:00Z",
+        "text": "Halley passed inside Venus's mean orbital radius.",
+        "media": []
+      },
+      {
+        "name": "Giotto encounter",
+        "whenUtc": "1986-03-14T00:00:00Z",
+        "text": "ESA's Giotto spacecraft passed close to the comet nucleus.",
+        "media": []
+      },
+      {
+        "name": "End of track",
+        "whenUtc": "AUTO_FROM_DATA_END",
+        "text": "End of the selected interval, not necessarily the end of the object's journey.",
+        "media": []
+      }
+    ]
+  }
+}

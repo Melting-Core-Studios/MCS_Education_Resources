@@ -1,0 +1,49 @@
+{
+  "id": "borisov",
+  "title": "2I/Borisov",
+  "subtitle": "First confirmed interstellar comet",
+  "type": "interstellar-comet",
+  "category": "interstellar",
+  "visualization": "position-marker",
+  "source": "https://science.nasa.gov/solar-system/comets/2i-borisov/",
+  "assets": {},
+  "ephemeris": {
+    "mode": "static-feed",
+    "manifestUrl": "https://raw.githubusercontent.com/Melting-Core-Studios/MCS_Education_Resources/refs/heads/main/NASA_Data/events_in_our_solar_system/output/borisov/manifest.json",
+    "probeDatasetId": "borisov_1d",
+    "hiDatasetIds": [],
+    "center": "solar-system-barycenter",
+    "trail": {
+      "enabled": true
+    }
+  },
+  "timeline": {
+    "summary": "",
+    "stages": [
+      {
+        "name": "Start of track",
+        "whenUtc": "AUTO_FROM_DATA_START",
+        "text": "Beginning of the selected JPL Horizons interval.",
+        "media": []
+      },
+      {
+        "name": "Discovery",
+        "whenUtc": "2019-08-30T00:00:00Z",
+        "text": "Gennadiy Borisov discovered the active comet.",
+        "media": []
+      },
+      {
+        "name": "Perihelion",
+        "whenUtc": "2019-12-08T00:00:00Z",
+        "text": "The comet passed closest to the Sun and continued out of the Solar System.",
+        "media": []
+      },
+      {
+        "name": "End of track",
+        "whenUtc": "AUTO_FROM_DATA_END",
+        "text": "End of the selected interval, not necessarily the end of the object's journey.",
+        "media": []
+      }
+    ]
+  }
+}

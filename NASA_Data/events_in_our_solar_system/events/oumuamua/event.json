@@ -1,0 +1,49 @@
+{
+  "id": "oumuamua",
+  "title": "1I/ʻOumuamua",
+  "subtitle": "First detected interstellar visitor",
+  "type": "interstellar-object",
+  "category": "interstellar",
+  "visualization": "position-marker",
+  "source": "https://science.nasa.gov/solar-system/comets/oumuamua/",
+  "assets": {},
+  "ephemeris": {
+    "mode": "static-feed",
+    "manifestUrl": "https://raw.githubusercontent.com/Melting-Core-Studios/MCS_Education_Resources/refs/heads/main/NASA_Data/events_in_our_solar_system/output/oumuamua/manifest.json",
+    "probeDatasetId": "oumuamua_1d",
+    "hiDatasetIds": [],
+    "center": "solar-system-barycenter",
+    "trail": {
+      "enabled": true
+    }
+  },
+  "timeline": {
+    "summary": "Reconstructed trajectory; no directly resolved shape is available.",
+    "stages": [
+      {
+        "name": "Start of track",
+        "whenUtc": "AUTO_FROM_DATA_START",
+        "text": "Beginning of the selected JPL Horizons interval.",
+        "media": []
+      },
+      {
+        "name": "Solar passage",
+        "whenUtc": "2017-09-09T00:00:00Z",
+        "text": "The object passed perihelion before it was discovered.",
+        "media": []
+      },
+      {
+        "name": "Discovery",
+        "whenUtc": "2017-10-19T00:00:00Z",
+        "text": "Pan-STARRS detected the first known interstellar object; its unbound trajectory distinguishes it from typical Solar System small bodies.",
+        "media": []
+      },
+      {
+        "name": "End of track",
+        "whenUtc": "AUTO_FROM_DATA_END",
+        "text": "End of the selected interval, not necessarily the end of the object's journey.",
+        "media": []
+      }
+    ]
+  }
+}

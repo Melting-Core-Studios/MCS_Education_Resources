@@ -1,0 +1,61 @@
+{
+  "id": "comet_67p",
+  "title": "67P/Churyumov–Gerasimenko",
+  "subtitle": "Rosetta's comet during its solar passage",
+  "type": "comet",
+  "category": "comets",
+  "visualization": "position-marker",
+  "source": "https://science.nasa.gov/solar-system/comets/67p-churyumov-gerasimenko/",
+  "assets": {},
+  "ephemeris": {
+    "mode": "static-feed",
+    "manifestUrl": "https://raw.githubusercontent.com/Melting-Core-Studios/MCS_Education_Resources/refs/heads/main/NASA_Data/events_in_our_solar_system/output/comet_67p/manifest.json",
+    "probeDatasetId": "comet_67p_1d",
+    "hiDatasetIds": [],
+    "center": "solar-system-barycenter",
+    "trail": {
+      "enabled": true
+    }
+  },
+  "timeline": {
+    "summary": "",
+    "stages": [
+      {
+        "name": "Start of track",
+        "whenUtc": "AUTO_FROM_DATA_START",
+        "text": "Beginning of the selected JPL Horizons interval.",
+        "media": []
+      },
+      {
+        "name": "Rosetta rendezvous",
+        "whenUtc": "2014-08-06T00:00:00Z",
+        "text": "Rosetta reached the comet.",
+        "media": []
+      },
+      {
+        "name": "Philae landing",
+        "whenUtc": "2014-11-12T00:00:00Z",
+        "text": "Philae touched down on the nucleus.",
+        "media": []
+      },
+      {
+        "name": "Perihelion",
+        "whenUtc": "2015-08-13T00:00:00Z",
+        "text": "The comet passed its closest point to the Sun.",
+        "media": []
+      },
+      {
+        "name": "Rosetta mission end",
+        "whenUtc": "2016-09-30T00:00:00Z",
+        "text": "Rosetta descended onto the comet.",
+        "media": []
+      },
+      {
+        "name": "End of track",
+        "whenUtc": "AUTO_FROM_DATA_END",
+        "text": "End of the selected interval, not necessarily the end of the object's journey.",
+        "media": []
+      }
+    ]
+  }
+}
