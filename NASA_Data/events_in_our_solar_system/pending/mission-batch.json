@@ -465,6 +465,804 @@
           "text": "End of the selected historical interval."
         }
       ]
+    },
+    {
+      "id": "eris",
+      "title": "Dwarf planet Eris",
+      "subtitle": "Distant dwarf planet with a highly inclined orbit",
+      "type": "dwarf-planet",
+      "category": "dwarf-planets",
+      "target": "136199;",
+      "start": "2005-01-01",
+      "end": "2026-01-01",
+      "source": "https://science.nasa.gov/dwarf-planets/eris/",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/eris/manifest.json",
+      "probeDatasetId": "eris_1d",
+      "hiDatasetIds": [],
+      "windows": [],
+      "visualization": "model",
+      "stages": [
+        {
+          "name": "Start of track",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Beginning of the selected JPL Horizons interval."
+        },
+        {
+          "name": "Outer Solar System",
+          "whenUtc": "2015-01-01T00:00:00Z",
+          "text": "Compare the distant object's position and slow motion with the giant planets. This interval covers only a fraction of its orbit."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected interval, not necessarily the end of the object's journey."
+        }
+      ],
+      "curatedModel": "NASA_Data/models/planet_eris.glb",
+      "modelCredit": "MCS Education curated illustrative 3D asset (existing repository)"
+    },
+    {
+      "id": "haumea",
+      "title": "Dwarf planet Haumea",
+      "subtitle": "Rapidly rotating elongated dwarf planet",
+      "type": "dwarf-planet",
+      "category": "dwarf-planets",
+      "target": "136108;",
+      "start": "2005-01-01",
+      "end": "2026-01-01",
+      "source": "https://science.nasa.gov/dwarf-planets/haumea/",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/haumea/manifest.json",
+      "probeDatasetId": "haumea_1d",
+      "hiDatasetIds": [],
+      "windows": [],
+      "visualization": "model",
+      "stages": [
+        {
+          "name": "Start of track",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Beginning of the selected JPL Horizons interval."
+        },
+        {
+          "name": "Outer Solar System",
+          "whenUtc": "2015-01-01T00:00:00Z",
+          "text": "Compare the distant object's position and slow motion with the giant planets. This interval covers only a fraction of its orbit."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected interval, not necessarily the end of the object's journey."
+        }
+      ],
+      "curatedModel": "NASA_Data/models/planet_haumea.glb",
+      "modelCredit": "MCS Education curated illustrative 3D asset (existing repository)"
+    },
+    {
+      "id": "makemake",
+      "title": "Dwarf planet Makemake",
+      "subtitle": "Icy Kuiper Belt dwarf planet",
+      "type": "dwarf-planet",
+      "category": "dwarf-planets",
+      "target": "136472;",
+      "start": "2005-01-01",
+      "end": "2026-01-01",
+      "source": "https://science.nasa.gov/dwarf-planets/Makemake/",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/makemake/manifest.json",
+      "probeDatasetId": "makemake_1d",
+      "hiDatasetIds": [],
+      "windows": [],
+      "visualization": "model",
+      "stages": [
+        {
+          "name": "Start of track",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Beginning of the selected JPL Horizons interval."
+        },
+        {
+          "name": "Outer Solar System",
+          "whenUtc": "2015-01-01T00:00:00Z",
+          "text": "Compare the distant object's position and slow motion with the giant planets. This interval covers only a fraction of its orbit."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected interval, not necessarily the end of the object's journey."
+        }
+      ],
+      "curatedModel": "NASA_Data/models/planet_makemake.glb",
+      "modelCredit": "MCS Education curated illustrative 3D asset (existing repository)"
+    },
+    {
+      "id": "oumuamua",
+      "title": "1I/ʻOumuamua",
+      "subtitle": "First detected interstellar visitor",
+      "type": "interstellar-object",
+      "category": "interstellar",
+      "target": "DES=1I;",
+      "start": "2017-06-01",
+      "end": "2018-06-01",
+      "source": "https://science.nasa.gov/solar-system/comets/oumuamua/",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/oumuamua/manifest.json",
+      "probeDatasetId": "oumuamua_1d",
+      "hiDatasetIds": [],
+      "windows": [],
+      "visualization": "position-marker",
+      "stages": [
+        {
+          "name": "Start of track",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Beginning of the selected JPL Horizons interval."
+        },
+        {
+          "name": "Solar passage",
+          "whenUtc": "2017-09-09T00:00:00Z",
+          "text": "The object passed perihelion before it was discovered."
+        },
+        {
+          "name": "Discovery",
+          "whenUtc": "2017-10-19T00:00:00Z",
+          "text": "Pan-STARRS detected the first known interstellar object; its unbound trajectory distinguishes it from typical Solar System small bodies."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected interval, not necessarily the end of the object's journey."
+        }
+      ],
+      "summary": "Reconstructed trajectory; no directly resolved shape is available."
+    },
+    {
+      "id": "borisov",
+      "title": "2I/Borisov",
+      "subtitle": "First confirmed interstellar comet",
+      "type": "interstellar-comet",
+      "category": "interstellar",
+      "target": "DES=2I;",
+      "start": "2019-05-01",
+      "end": "2020-06-01",
+      "source": "https://science.nasa.gov/solar-system/comets/2i-borisov/",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/borisov/manifest.json",
+      "probeDatasetId": "borisov_1d",
+      "hiDatasetIds": [],
+      "windows": [],
+      "visualization": "position-marker",
+      "stages": [
+        {
+          "name": "Start of track",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Beginning of the selected JPL Horizons interval."
+        },
+        {
+          "name": "Discovery",
+          "whenUtc": "2019-08-30T00:00:00Z",
+          "text": "Gennadiy Borisov discovered the active comet."
+        },
+        {
+          "name": "Perihelion",
+          "whenUtc": "2019-12-08T00:00:00Z",
+          "text": "The comet passed closest to the Sun and continued out of the Solar System."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected interval, not necessarily the end of the object's journey."
+        }
+      ]
+    },
+    {
+      "id": "atlas_3i",
+      "title": "3I/ATLAS",
+      "subtitle": "Third confirmed interstellar object",
+      "type": "interstellar-comet",
+      "category": "interstellar",
+      "target": "DES=3I;",
+      "start": "2025-03-01",
+      "end": "2026-08-01",
+      "source": "https://science.nasa.gov/solar-system/comets/3i-atlas/3i-atlas-facts-and-faqs/",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/atlas_3i/manifest.json",
+      "probeDatasetId": "atlas_3i_1d",
+      "hiDatasetIds": [],
+      "windows": [],
+      "visualization": "position-marker",
+      "stages": [
+        {
+          "name": "Start of track",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Beginning of the selected JPL Horizons interval."
+        },
+        {
+          "name": "Discovery",
+          "whenUtc": "2025-07-01T00:00:00Z",
+          "text": "The ATLAS survey identified the interstellar comet."
+        },
+        {
+          "name": "Perihelion",
+          "whenUtc": "2025-10-30T00:00:00Z",
+          "text": "Closest solar approach was about 1.4 AU."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected interval, not necessarily the end of the object's journey."
+        }
+      ]
+    },
+    {
+      "id": "apophis",
+      "title": "Asteroid (99942) Apophis",
+      "subtitle": "Predicted safe Earth flyby in 2029",
+      "type": "asteroid",
+      "category": "asteroids",
+      "target": "99942;",
+      "start": "2029-01-01",
+      "end": "2029-07-01",
+      "source": "https://science.nasa.gov/solar-system/asteroids/apophis/",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/apophis/manifest.json",
+      "probeDatasetId": "apophis_1d",
+      "hiDatasetIds": [
+        "apophis_earth_10m"
+      ],
+      "windows": [
+        {
+          "id": "apophis_earth_10m",
+          "start": "2029-04-12",
+          "end": "2029-04-15"
+        }
+      ],
+      "visualization": "position-marker",
+      "stages": [
+        {
+          "name": "Start of track",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Beginning of the selected JPL Horizons interval."
+        },
+        {
+          "name": "Predicted close approach",
+          "whenUtc": "2029-04-13T00:00:00Z",
+          "text": "Apophis is expected to pass safely near Earth. This is a forecast, not an observed event."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected interval, not necessarily the end of the object's journey."
+        }
+      ],
+      "tag": "Predicted"
+    },
+    {
+      "id": "ryugu",
+      "title": "Asteroid (162173) Ryugu",
+      "subtitle": "Hayabusa2 sample-return target",
+      "type": "asteroid",
+      "category": "asteroids",
+      "target": "162173;",
+      "start": "2018-01-01",
+      "end": "2020-12-31",
+      "source": "https://ssd.jpl.nasa.gov/sb/targets.html",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/ryugu/manifest.json",
+      "probeDatasetId": "ryugu_1d",
+      "hiDatasetIds": [],
+      "windows": [],
+      "visualization": "position-marker",
+      "stages": [
+        {
+          "name": "Start of track",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Beginning of the selected JPL Horizons interval."
+        },
+        {
+          "name": "Hayabusa2 rendezvous",
+          "whenUtc": "2018-06-27T00:00:00Z",
+          "text": "Hayabusa2 reached Ryugu to study and sample its surface."
+        },
+        {
+          "name": "Sample return",
+          "whenUtc": "2020-12-06T00:00:00Z",
+          "text": "Samples returned to Earth; this trajectory follows Ryugu itself."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected interval, not necessarily the end of the object's journey."
+        }
+      ]
+    },
+    {
+      "id": "didymos",
+      "title": "Asteroid (65803) Didymos",
+      "subtitle": "DART planetary-defence target system",
+      "type": "asteroid",
+      "category": "asteroids",
+      "target": "65803;",
+      "start": "2021-11-01",
+      "end": "2023-01-01",
+      "source": "https://science.nasa.gov/solar-system/asteroids/didymos/",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/didymos/manifest.json",
+      "probeDatasetId": "didymos_1d",
+      "hiDatasetIds": [],
+      "windows": [],
+      "visualization": "position-marker",
+      "stages": [
+        {
+          "name": "Start of track",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Beginning of the selected JPL Horizons interval."
+        },
+        {
+          "name": "DART impact",
+          "whenUtc": "2022-09-26T00:00:00Z",
+          "text": "DART struck Didymos' small companion Dimorphos, altering its mutual orbit. This track follows the system around the Sun, not Dimorphos around Didymos."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected interval, not necessarily the end of the object's journey."
+        }
+      ]
+    },
+    {
+      "id": "psyche_asteroid",
+      "title": "Asteroid (16) Psyche",
+      "subtitle": "Metal-rich main-belt asteroid",
+      "type": "asteroid",
+      "category": "asteroids",
+      "target": "16;",
+      "start": "2023-01-01",
+      "end": "2026-01-01",
+      "source": "https://science.nasa.gov/mission/psyche/",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/psyche_asteroid/manifest.json",
+      "probeDatasetId": "psyche_asteroid_1d",
+      "hiDatasetIds": [],
+      "windows": [],
+      "visualization": "position-marker",
+      "stages": [
+        {
+          "name": "Start of track",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Beginning of the selected JPL Horizons interval."
+        },
+        {
+          "name": "Psyche spacecraft launch",
+          "whenUtc": "2023-10-13T00:00:00Z",
+          "text": "NASA launched the mission to investigate this unusual asteroid. This track follows the asteroid itself."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected interval, not necessarily the end of the object's journey."
+        }
+      ]
+    },
+    {
+      "id": "halley",
+      "title": "1P/Halley",
+      "subtitle": "The 1986 return of Halley's comet",
+      "type": "comet",
+      "category": "comets",
+      "target": "DES=1P;CAP;",
+      "start": "1985-01-01",
+      "end": "1987-01-01",
+      "source": "https://science.nasa.gov/solar-system/comets/1p-halley/",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/halley/manifest.json",
+      "probeDatasetId": "halley_1d",
+      "hiDatasetIds": [],
+      "windows": [],
+      "visualization": "position-marker",
+      "stages": [
+        {
+          "name": "Start of track",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Beginning of the selected JPL Horizons interval."
+        },
+        {
+          "name": "Perihelion",
+          "whenUtc": "1986-02-09T00:00:00Z",
+          "text": "Halley passed inside Venus's mean orbital radius."
+        },
+        {
+          "name": "Giotto encounter",
+          "whenUtc": "1986-03-14T00:00:00Z",
+          "text": "ESA's Giotto spacecraft passed close to the comet nucleus."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected interval, not necessarily the end of the object's journey."
+        }
+      ]
+    },
+    {
+      "id": "comet_67p",
+      "title": "67P/Churyumov–Gerasimenko",
+      "subtitle": "Rosetta's comet during its solar passage",
+      "type": "comet",
+      "category": "comets",
+      "target": "DES=67P;CAP;",
+      "start": "2014-01-01",
+      "end": "2017-01-01",
+      "source": "https://science.nasa.gov/solar-system/comets/67p-churyumov-gerasimenko/",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/comet_67p/manifest.json",
+      "probeDatasetId": "comet_67p_1d",
+      "hiDatasetIds": [],
+      "windows": [],
+      "visualization": "position-marker",
+      "stages": [
+        {
+          "name": "Start of track",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Beginning of the selected JPL Horizons interval."
+        },
+        {
+          "name": "Rosetta rendezvous",
+          "whenUtc": "2014-08-06T00:00:00Z",
+          "text": "Rosetta reached the comet."
+        },
+        {
+          "name": "Philae landing",
+          "whenUtc": "2014-11-12T00:00:00Z",
+          "text": "Philae touched down on the nucleus."
+        },
+        {
+          "name": "Perihelion",
+          "whenUtc": "2015-08-13T00:00:00Z",
+          "text": "The comet passed its closest point to the Sun."
+        },
+        {
+          "name": "Rosetta mission end",
+          "whenUtc": "2016-09-30T00:00:00Z",
+          "text": "Rosetta descended onto the comet."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected interval, not necessarily the end of the object's journey."
+        }
+      ]
+    },
+    {
+      "id": "dawn",
+      "title": "Dawn",
+      "subtitle": "Ion propulsion to Vesta and Ceres",
+      "type": "mission",
+      "category": "spacecraft",
+      "target": "-203",
+      "start": "2007-09-28",
+      "end": "2018-10-31",
+      "source": "https://science.nasa.gov/mission/dawn/",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/dawn/manifest.json",
+      "probeDatasetId": "dawn_1d",
+      "hiDatasetIds": [
+        "dawn_vesta_10m",
+        "dawn_ceres_10m"
+      ],
+      "windows": [
+        {
+          "id": "dawn_vesta_10m",
+          "start": "2011-07-15",
+          "end": "2011-07-18"
+        },
+        {
+          "id": "dawn_ceres_10m",
+          "start": "2015-03-05",
+          "end": "2015-03-08"
+        }
+      ],
+      "visualization": "position-marker",
+      "stages": [
+        {
+          "name": "Start of track",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Beginning of the selected JPL Horizons interval."
+        },
+        {
+          "name": "Vesta arrival",
+          "whenUtc": "2011-07-16T00:00:00Z",
+          "text": "Dawn entered orbit around Vesta."
+        },
+        {
+          "name": "Ceres arrival",
+          "whenUtc": "2015-03-06T00:00:00Z",
+          "text": "Dawn entered orbit around Ceres."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected interval, not necessarily the end of the object's journey."
+        }
+      ],
+      "launchedBy": "NASA",
+      "launchYear": "2007",
+      "nationsInvolved": "USA",
+      "summary": "Cruise and selected encounter checkpoints. The daily trajectory does not resolve every close planetary orbit; use the high-resolution encounter intervals where supplied."
+    },
+    {
+      "id": "rosetta",
+      "title": "Rosetta",
+      "subtitle": "Comet rendezvous and Philae deployment",
+      "type": "mission",
+      "category": "spacecraft",
+      "target": "-226",
+      "start": "2004-03-03",
+      "end": "2016-09-29",
+      "source": "https://science.nasa.gov/mission/rosetta-philae/",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/rosetta/manifest.json",
+      "probeDatasetId": "rosetta_1d",
+      "hiDatasetIds": [
+        "rosetta_lutetia_10m",
+        "rosetta_philae_10m"
+      ],
+      "windows": [
+        {
+          "id": "rosetta_lutetia_10m",
+          "start": "2010-07-09",
+          "end": "2010-07-12"
+        },
+        {
+          "id": "rosetta_philae_10m",
+          "start": "2014-11-11",
+          "end": "2014-11-14"
+        }
+      ],
+      "visualization": "position-marker",
+      "stages": [
+        {
+          "name": "Start of track",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Beginning of the selected JPL Horizons interval."
+        },
+        {
+          "name": "Lutetia flyby",
+          "whenUtc": "2010-07-10T00:00:00Z",
+          "text": "Rosetta flew past asteroid Lutetia."
+        },
+        {
+          "name": "Comet rendezvous",
+          "whenUtc": "2014-08-06T00:00:00Z",
+          "text": "Rosetta reached 67P."
+        },
+        {
+          "name": "Philae landing",
+          "whenUtc": "2014-11-12T00:00:00Z",
+          "text": "The lander separated and touched down on the comet."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected interval, not necessarily the end of the object's journey."
+        }
+      ],
+      "launchedBy": "ESA",
+      "launchYear": "2004",
+      "nationsInvolved": "Europe",
+      "summary": "Cruise and selected encounter checkpoints. The daily trajectory does not resolve every close planetary orbit; use the high-resolution encounter intervals where supplied."
+    },
+    {
+      "id": "hayabusa2",
+      "title": "Hayabusa2",
+      "subtitle": "Ryugu sample collection and Earth return",
+      "type": "mission",
+      "category": "spacecraft",
+      "target": "-37",
+      "start": "2014-12-04",
+      "end": "2020-12-05",
+      "source": "https://ssd.jpl.nasa.gov/sb/targets.html",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/hayabusa2/manifest.json",
+      "probeDatasetId": "hayabusa2_1d",
+      "hiDatasetIds": [
+        "hayabusa2_ryugu_10m"
+      ],
+      "windows": [
+        {
+          "id": "hayabusa2_ryugu_10m",
+          "start": "2018-06-26",
+          "end": "2018-06-29"
+        }
+      ],
+      "visualization": "position-marker",
+      "stages": [
+        {
+          "name": "Start of track",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Beginning of the selected JPL Horizons interval."
+        },
+        {
+          "name": "Ryugu arrival",
+          "whenUtc": "2018-06-27T00:00:00Z",
+          "text": "Hayabusa2 arrived at asteroid Ryugu."
+        },
+        {
+          "name": "First touchdown",
+          "whenUtc": "2019-02-22T00:00:00Z",
+          "text": "The spacecraft collected material from the asteroid."
+        },
+        {
+          "name": "Ryugu departure",
+          "whenUtc": "2019-11-13T00:00:00Z",
+          "text": "Hayabusa2 began its return to Earth."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected interval, not necessarily the end of the object's journey."
+        }
+      ],
+      "launchedBy": "JAXA",
+      "launchYear": "2014",
+      "nationsInvolved": "Japan",
+      "summary": "Cruise and selected encounter checkpoints. The daily trajectory does not resolve every close planetary orbit; use the high-resolution encounter intervals where supplied."
+    },
+    {
+      "id": "messenger",
+      "title": "MESSENGER",
+      "subtitle": "Mercury flybys and orbital science",
+      "type": "mission",
+      "category": "spacecraft",
+      "target": "-236",
+      "start": "2004-08-04",
+      "end": "2015-04-30",
+      "source": "https://science.nasa.gov/mission/messenger/",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/messenger/manifest.json",
+      "probeDatasetId": "messenger_1d",
+      "hiDatasetIds": [
+        "messenger_mercury_10m"
+      ],
+      "windows": [
+        {
+          "id": "messenger_mercury_10m",
+          "start": "2011-03-17",
+          "end": "2011-03-20"
+        }
+      ],
+      "visualization": "position-marker",
+      "stages": [
+        {
+          "name": "Start of track",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Beginning of the selected JPL Horizons interval."
+        },
+        {
+          "name": "Mercury first flyby",
+          "whenUtc": "2008-01-14T00:00:00Z",
+          "text": "MESSENGER performed its first Mercury flyby."
+        },
+        {
+          "name": "Mercury orbit insertion",
+          "whenUtc": "2011-03-18T00:00:00Z",
+          "text": "The spacecraft entered Mercury orbit."
+        },
+        {
+          "name": "Final day",
+          "whenUtc": "2015-04-30T00:00:00Z",
+          "text": "The spacecraft impacted Mercury later that day, after exhausting its usable fuel."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected interval, not necessarily the end of the object's journey."
+        }
+      ],
+      "launchedBy": "NASA",
+      "launchYear": "2004",
+      "nationsInvolved": "USA",
+      "summary": "Cruise and selected encounter checkpoints. The daily trajectory does not resolve every close planetary orbit; use the high-resolution encounter intervals where supplied."
+    },
+    {
+      "id": "dart",
+      "title": "DART",
+      "subtitle": "Interplanetary cruise to the Dimorphos impact",
+      "type": "mission",
+      "category": "spacecraft",
+      "target": "-135",
+      "start": "2021-11-25",
+      "end": "2022-09-26",
+      "source": "https://science.nasa.gov/mission/dart/",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/dart/manifest.json",
+      "probeDatasetId": "dart_1d",
+      "hiDatasetIds": [
+        "dart_approach_10m"
+      ],
+      "windows": [
+        {
+          "id": "dart_approach_10m",
+          "start": "2022-09-24",
+          "end": "2022-09-26"
+        }
+      ],
+      "visualization": "position-marker",
+      "stages": [
+        {
+          "name": "Start of track",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Beginning of the selected JPL Horizons interval."
+        },
+        {
+          "name": "Impact day",
+          "whenUtc": "2022-09-26T00:00:00Z",
+          "text": "DART struck Dimorphos at 23:14 UTC, demonstrating asteroid deflection. The daily track ends on the day of impact, before the collision."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected interval, not necessarily the end of the object's journey."
+        }
+      ],
+      "launchedBy": "NASA",
+      "launchYear": "2021",
+      "nationsInvolved": "USA",
+      "summary": "Cruise and selected encounter checkpoints. The daily trajectory does not resolve every close planetary orbit; use the high-resolution encounter intervals where supplied."
+    },
+    {
+      "id": "lucy",
+      "title": "Lucy",
+      "subtitle": "Main-belt asteroid encounters on the way to the Trojans",
+      "type": "mission",
+      "category": "spacecraft",
+      "target": "-49",
+      "start": "2021-10-17",
+      "end": "2025-05-01",
+      "source": "https://science.nasa.gov/mission/lucy/",
+      "center": "solar-system-barycenter",
+      "ephemerisManifest": "NASA_Data/events_in_our_solar_system/output/lucy/manifest.json",
+      "probeDatasetId": "lucy_1d",
+      "hiDatasetIds": [
+        "lucy_dinkinesh_10m",
+        "lucy_donaldjohanson_10m"
+      ],
+      "windows": [
+        {
+          "id": "lucy_dinkinesh_10m",
+          "start": "2023-10-31",
+          "end": "2023-11-03"
+        },
+        {
+          "id": "lucy_donaldjohanson_10m",
+          "start": "2025-04-19",
+          "end": "2025-04-22"
+        }
+      ],
+      "visualization": "position-marker",
+      "stages": [
+        {
+          "name": "Start of track",
+          "whenUtc": "AUTO_FROM_DATA_START",
+          "text": "Beginning of the selected JPL Horizons interval."
+        },
+        {
+          "name": "Dinkinesh flyby",
+          "whenUtc": "2023-11-01T00:00:00Z",
+          "text": "Lucy discovered that Dinkinesh has a contact-binary satellite."
+        },
+        {
+          "name": "Donaldjohanson flyby",
+          "whenUtc": "2025-04-20T00:00:00Z",
+          "text": "Lucy encountered the main-belt asteroid before continuing toward the Jupiter Trojans."
+        },
+        {
+          "name": "End of track",
+          "whenUtc": "AUTO_FROM_DATA_END",
+          "text": "End of the selected interval, not necessarily the end of the object's journey."
+        }
+      ],
+      "launchedBy": "NASA",
+      "launchYear": "2021",
+      "nationsInvolved": "USA",
+      "summary": "Cruise and selected encounter checkpoints. The daily trajectory does not resolve every close planetary orbit; use the high-resolution encounter intervals where supplied."
     }
   ]
 }

@@ -17,9 +17,10 @@ export function validateTimes(t){
 }
 function validatePV(pv,n){if(!Array.isArray(pv)||pv.length!==6*n||!pv.every(Number.isFinite))throw Error('Invalid ephemeris state vectors');}
 export async function publish(spec,{write=false}={}){
- if(!/^[a-z0-9_]+$/.test(spec.id)||typeof spec.title!=='string'||!spec.title.trim()||!(spec.modelId||spec.curatedModel)||!spec.probeDatasetId||!['earth','solar-system-barycenter'].includes(spec.center)||!Array.isArray(spec.stages)||spec.stages.length<2)throw Error('Missing required event specification');
+ if(!/^[a-z0-9_]+$/.test(spec.id)||typeof spec.title!=='string'||!spec.title.trim()||!(spec.modelId||spec.curatedModel||spec.visualization==='position-marker')||!spec.probeDatasetId||!['earth','solar-system-barycenter'].includes(spec.center)||!Array.isArray(spec.stages)||spec.stages.length<2)throw Error('Missing required event specification');
  let model;
- if(spec.curatedModel){
+ if(spec.visualization==='position-marker'&&!spec.modelId&&!spec.curatedModel){model=null;}
+ else if(spec.curatedModel){
   if(!/^NASA_Data\/models\/[a-zA-Z0-9_-]+\.glb$/.test(spec.curatedModel)||!spec.modelCredit)throw Error('Invalid curated model');
   const bytes=await readFile(inside(spec.curatedModel));validateGLB(bytes);
   model={path:spec.curatedModel,credit:spec.modelCredit,sourcePage:spec.source,sha256:createHash('sha256').update(bytes).digest('hex')};
@@ -73,8 +74,8 @@ export async function publish(spec,{write=false}={}){
  if(!Array.isArray(catalog.events))throw Error('Invalid event catalogue');
  const old=catalog.events.find(e=>e.id===spec.id);
  if(old?.enabled)throw Error('Refusing to overwrite an existing enabled event');
- const event={id:spec.id,title:spec.title,subtitle:spec.subtitle||'',type:spec.type||'mission',assets:{model:{url:urlRoot+model.path,credit:model.credit,source:model.sourcePage,scale:1,rotationDeg:[0,0,0]}},ephemeris:{mode:'static-feed',manifestUrl:urlRoot+manifestPath,probeDatasetId:spec.probeDatasetId,hiDatasetIds:hiIds,center:spec.center,trail:{enabled:true}},timeline:{summary:spec.summary||'',stages:stages.map(s=>s.stage)}};
- const entry={id:spec.id,title:spec.title,subtitle:spec.subtitle||'',type:event.type,launchedBy:spec.launchedBy||null,launchYear:spec.launchYear||null,nationsInvolved:spec.nationsInvolved||null,enabled:true,eventManifestUrl:urlRoot+eventPath};
+ const event={id:spec.id,title:spec.title,subtitle:spec.subtitle||'',type:spec.type||'mission',category:spec.category||null,visualization:model?'model':'position-marker',source:spec.source||null,assets:model?{model:{url:urlRoot+model.path,credit:model.credit,source:model.sourcePage,scale:1,rotationDeg:[0,0,0]}}:{},ephemeris:{mode:'static-feed',manifestUrl:urlRoot+manifestPath,probeDatasetId:spec.probeDatasetId,hiDatasetIds:hiIds,center:spec.center,trail:{enabled:true}},timeline:{summary:spec.summary||'',stages:stages.map(s=>s.stage)}};
+ const entry={id:spec.id,title:spec.title,subtitle:spec.subtitle||'',type:event.type,category:spec.category||null,visualization:event.visualization,tag:spec.tag||(model?'Ready':'Position marker'),launchedBy:spec.launchedBy||null,launchYear:spec.launchYear||null,nationsInvolved:spec.nationsInvolved||null,enabled:true,eventManifestUrl:urlRoot+eventPath};
  if(write){
   await output(eventPath,event);
   catalog.events=old?catalog.events.map(e=>e.id===spec.id?entry:e):[...catalog.events,entry];
