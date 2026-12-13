@@ -2,7 +2,7 @@
   "meta": {
     "franchise": "Star Trek",
     "source": "Memory Alpha (MediaWiki Action API)",
-    "generatedAt": "2026-12-06T11:50:42+00:00",
+    "generatedAt": "2026-12-13T17:34:48+00:00",
     "planetEnrichment": {
       "enabled": true,
       "bodyPages": 12831,
@@ -2517,18 +2517,6 @@
       "stars": [
         {
           "name": "Aaron (Admiral) primary",
-          "type": "star"
-        }
-      ],
-      "planets": []
-    },
-    {
-      "name": "Aaron Baiers (Fleet Admiral)",
-      "category": "Single",
-      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
-      "stars": [
-        {
-          "name": "Aaron Baiers (Fleet Admiral) primary",
           "type": "star"
         }
       ],
@@ -26109,18 +26097,6 @@
       "stars": [
         {
           "name": "Crash-n-Burn Bar primary",
-          "type": "star"
-        }
-      ],
-      "planets": []
-    },
-    {
-      "name": "Crawfish étouffée",
-      "category": "Single",
-      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
-      "stars": [
-        {
-          "name": "Crawfish étouffée primary",
           "type": "star"
         }
       ],
@@ -51807,18 +51783,6 @@
       "planets": []
     },
     {
-      "name": "Imperial Starfleet",
-      "category": "Single",
-      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
-      "stars": [
-        {
-          "name": "Imperial Starfleet primary",
-          "type": "star"
-        }
-      ],
-      "planets": []
-    },
-    {
       "name": "Imperial Starfleet Academy",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -59535,12 +59499,12 @@
       "planets": []
     },
     {
-      "name": "Kalla System",
+      "name": "Kalla system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
       "stars": [
         {
-          "name": "Kalla System primary",
+          "name": "Kalla system primary",
           "type": "star"
         }
       ],
@@ -60693,6 +60657,18 @@
       "stars": [
         {
           "name": "Kelly (security) primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Kelly Bogel",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Kelly Bogel primary",
           "type": "star"
         }
       ],
@@ -63495,12 +63471,12 @@
       "planets": []
     },
     {
-      "name": "Laap system",
+      "name": "Laap System",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
       "stars": [
         {
-          "name": "Laap system primary",
+          "name": "Laap System primary",
           "type": "star"
         }
       ],
@@ -74403,12 +74379,12 @@
       "planets": []
     },
     {
-      "name": "Monica Navarrete (Vice Admiral)",
+      "name": "Monica Naverrete",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
       "stars": [
         {
-          "name": "Monica Navarrete (Vice Admiral) primary",
+          "name": "Monica Naverrete primary",
           "type": "star"
         }
       ],
@@ -75591,12 +75567,12 @@
       "planets": []
     },
     {
-      "name": "Mulchaey",
+      "name": "Mulcahey",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
       "stars": [
         {
-          "name": "Mulchaey primary",
+          "name": "Mulcahey primary",
           "type": "star"
         }
       ],
@@ -78201,6 +78177,18 @@
       "stars": [
         {
           "name": "Nissan Sentra primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Nivalla",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Nivalla primary",
           "type": "star"
         }
       ],
@@ -95679,18 +95667,6 @@
       "planets": []
     },
     {
-      "name": "Sao Paulo",
-      "category": "Single",
-      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
-      "stars": [
-        {
-          "name": "Sao Paulo primary",
-          "type": "star"
-        }
-      ],
-      "planets": []
-    },
-    {
       "name": "Sappora system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -98319,12 +98295,12 @@
       "planets": []
     },
     {
-      "name": "Silberger",
+      "name": "Silberbauer",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
       "stars": [
         {
-          "name": "Silberger primary",
+          "name": "Silberbauer primary",
           "type": "star"
         }
       ],
@@ -99597,6 +99573,18 @@
       "stars": [
         {
           "name": "Sopwith Camel primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Sorus Heracalia",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Sorus Heracalia primary",
           "type": "star"
         }
       ],
@@ -104967,6 +104955,18 @@
       "planets": []
     },
     {
+      "name": "São Paulo",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "São Paulo primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "T'Ana",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -107649,6 +107649,18 @@
       "stars": [
         {
           "name": "Terran primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Terran Armada",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Terran Armada primary",
           "type": "star"
         }
       ],
@@ -114183,9 +114195,6 @@
         },
         {
           "name": "Aaron (Admiral)"
-        },
-        {
-          "name": "Aaron Baiers (Fleet Admiral)"
         },
         {
           "name": "Aaron Baiers (Starfleet)"
@@ -120998,9 +121007,6 @@
           "name": "Cravic homeworld"
         },
         {
-          "name": "Crawfish étouffée"
-        },
-        {
           "name": "Cray's ship"
         },
         {
@@ -123578,7 +123584,7 @@
           "name": "Elas"
         },
         {
-          "name": "Elaysian homeworld"
+          "name": "Elaysia"
         },
         {
           "name": "Elba II"
@@ -128786,9 +128792,6 @@
           "name": "Imperial Stables"
         },
         {
-          "name": "Imperial Starfleet"
-        },
-        {
           "name": "Imperial Starfleet Academy"
         },
         {
@@ -131445,6 +131448,9 @@
         },
         {
           "name": "Kelly (security)"
+        },
+        {
+          "name": "Kelly Bogel"
         },
         {
           "name": "Kelowitz"
@@ -135797,6 +135803,9 @@
           "name": "Michigan Avenue"
         },
         {
+          "name": "Micromius"
+        },
+        {
           "name": "Microsoft"
         },
         {
@@ -136217,7 +136226,7 @@
           "name": "Money"
         },
         {
-          "name": "Monica Navarrete (Vice Admiral)"
+          "name": "Monica Naverrete"
         },
         {
           "name": "Monico C. Aguayo"
@@ -136529,7 +136538,7 @@
           "name": "Mulberry Street"
         },
         {
-          "name": "Mulchaey"
+          "name": "Mulcahey"
         },
         {
           "name": "Muliq Al Alcazar"
@@ -142898,9 +142907,6 @@
           "name": "Santeria"
         },
         {
-          "name": "Sao Paulo"
-        },
-        {
           "name": "Saowin's planet"
         },
         {
@@ -143864,7 +143870,7 @@
           "name": "Silaran Prin"
         },
         {
-          "name": "Silberger"
+          "name": "Silberbauer"
         },
         {
           "name": "Silent Forrester"
@@ -144315,6 +144321,9 @@
         },
         {
           "name": "Sorren"
+        },
+        {
+          "name": "Sorus Heracalia"
         },
         {
           "name": "Sorval"
@@ -145820,6 +145829,9 @@
           "name": "Syvek"
         },
         {
+          "name": "São Paulo"
+        },
+        {
           "name": "T'Ana"
         },
         {
@@ -146282,10 +146294,10 @@
           "name": "Tak Tak homeworld"
         },
         {
-          "name": "Takara"
+          "name": "Takar II"
         },
         {
-          "name": "Takarian homeworld"
+          "name": "Takara"
         },
         {
           "name": "Take You Down"
@@ -146907,6 +146919,9 @@
         },
         {
           "name": "Terran"
+        },
+        {
+          "name": "Terran Armada"
         },
         {
           "name": "Terran cabinet"
@@ -151233,9 +151248,6 @@
         },
         {
           "name": "Western"
-        },
-        {
-          "name": "Western Europe"
         },
         {
           "name": "Westervliet"
@@ -158065,6 +158077,18 @@
       "planets": []
     },
     {
+      "name": "Wager's Star",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Wager's Star primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
       "name": "Wake Me Up Before You Go-Go",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -159133,18 +159157,6 @@
       "planets": []
     },
     {
-      "name": "Western Europe",
-      "category": "Single",
-      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
-      "stars": [
-        {
-          "name": "Western Europe primary",
-          "type": "star"
-        }
-      ],
-      "planets": []
-    },
-    {
       "name": "Westervliet",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
@@ -159943,6 +159955,18 @@
       "stars": [
         {
           "name": "Williams (Male Ensign) primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Williams Star",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Williams Star primary",
           "type": "star"
         }
       ],

@@ -2,7 +2,7 @@
   "meta": {
     "franchise": "Star Wars",
     "source": "Wookieepedia (MediaWiki Action API)",
-    "generatedAt": "2026-12-06T11:56:08+00:00",
+    "generatedAt": "2026-12-13T17:39:39+00:00",
     "planetEnrichment": {
       "enabled": true,
       "bodyPages": 7251,
@@ -10,7 +10,7 @@
       "categoryHintsUsed": true,
       "attached": 6453,
       "unassigned": 798,
-      "createdSystemsFromBodies": 34
+      "createdSystemsFromBodies": 33
     },
     "includesMoons": true
   },
@@ -30107,7 +30107,11 @@
           "type": "star"
         }
       ],
-      "planets": []
+      "planets": [
+        {
+          "name": "Unidentified dead moon (Cron system)"
+        }
+      ]
     },
     {
       "name": "Crondre system",
@@ -66753,18 +66757,6 @@
           "type": "star"
         }
       ],
-      "planets": []
-    },
-    {
-      "name": "Janix's star system",
-      "category": "Single",
-      "notes": "Created from body pages (derived system reference). Source: Wookieepedia (MediaWiki Action API).",
-      "stars": [
-        {
-          "name": "Janix's star system primary",
-          "type": "star"
-        }
-      ],
       "planets": [
         {
           "name": "Janix"
@@ -95248,10 +95240,10 @@
           "name": "M'buh"
         },
         {
-          "name": "N'zoth"
+          "name": "N'Zoth"
         },
         {
-          "name": "N'Zoth"
+          "name": "N'zoth"
         },
         {
           "name": "Pa'aal"
@@ -121472,10 +121464,10 @@
           "name": "Rishi"
         },
         {
-          "name": "Rishi Moon"
+          "name": "Rishi moon"
         },
         {
-          "name": "Rishi moon"
+          "name": "Rishi Moon"
         },
         {
           "name": "Rishi/Legends"
@@ -127218,11 +127210,7 @@
           "type": "star"
         }
       ],
-      "planets": [
-        {
-          "name": "Serenity (planet)"
-        }
-      ]
+      "planets": []
     },
     {
       "name": "Serenity system/Legends",
