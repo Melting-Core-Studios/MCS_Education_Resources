@@ -2,13 +2,13 @@
   "meta": {
     "franchise": "Star Wars",
     "source": "Wookieepedia (MediaWiki Action API)",
-    "generatedAt": "2026-12-13T17:39:39+00:00",
+    "generatedAt": "2026-12-20T09:23:53+00:00",
     "planetEnrichment": {
       "enabled": true,
-      "bodyPages": 7251,
+      "bodyPages": 7253,
       "wikitextFetched": true,
       "categoryHintsUsed": true,
-      "attached": 6453,
+      "attached": 6455,
       "unassigned": 798,
       "createdSystemsFromBodies": 33
     },
@@ -33774,11 +33774,7 @@
           "type": "star"
         }
       ],
-      "planets": [
-        {
-          "name": "Sanbra"
-        }
-      ]
+      "planets": []
     },
     {
       "name": "De'etta system/Legends",
@@ -59812,7 +59808,11 @@
           "type": "star"
         }
       ],
-      "planets": []
+      "planets": [
+        {
+          "name": "Hei 8"
+        }
+      ]
     },
     {
       "name": "Heleth system",
@@ -95240,10 +95240,10 @@
           "name": "M'buh"
         },
         {
-          "name": "N'Zoth"
+          "name": "N'zoth"
         },
         {
-          "name": "N'zoth"
+          "name": "N'Zoth"
         },
         {
           "name": "Pa'aal"
@@ -124704,7 +124704,11 @@
           "type": "star"
         }
       ],
-      "planets": []
+      "planets": [
+        {
+          "name": "Sanbra"
+        }
+      ]
     },
     {
       "name": "Sanbra system/Legends",
@@ -135309,6 +135313,9 @@
         }
       ],
       "planets": [
+        {
+          "name": "Svivren"
+        },
         {
           "name": "Svivren/Legends"
         }

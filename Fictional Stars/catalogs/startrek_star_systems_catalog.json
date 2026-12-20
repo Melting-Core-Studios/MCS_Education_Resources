@@ -2,14 +2,14 @@
   "meta": {
     "franchise": "Star Trek",
     "source": "Memory Alpha (MediaWiki Action API)",
-    "generatedAt": "2026-12-13T17:34:48+00:00",
+    "generatedAt": "2026-12-20T09:18:36+00:00",
     "planetEnrichment": {
       "enabled": true,
-      "bodyPages": 12831,
+      "bodyPages": 12836,
       "wikitextFetched": true,
       "categoryHintsUsed": false,
       "attached": 0,
-      "unassigned": 12831,
+      "unassigned": 12836,
       "createdSystemsFromBodies": 0
     }
   },
@@ -5097,6 +5097,18 @@
       "stars": [
         {
           "name": "All's Well That Ends Well primary",
+          "type": "star"
+        }
+      ],
+      "planets": []
+    },
+    {
+      "name": "Allcot Bock",
+      "category": "Single",
+      "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
+      "stars": [
+        {
+          "name": "Allcot Bock primary",
           "type": "star"
         }
       ],
@@ -59499,12 +59511,12 @@
       "planets": []
     },
     {
-      "name": "Kalla system",
+      "name": "Kalla System",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
       "stars": [
         {
-          "name": "Kalla system primary",
+          "name": "Kalla System primary",
           "type": "star"
         }
       ],
@@ -63471,12 +63483,12 @@
       "planets": []
     },
     {
-      "name": "Laap System",
+      "name": "Laap system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
       "stars": [
         {
-          "name": "Laap System primary",
+          "name": "Laap system primary",
           "type": "star"
         }
       ],
@@ -72855,12 +72867,12 @@
       "planets": []
     },
     {
-      "name": "Michael J. Lin",
+      "name": "Michael J. Lim",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
       "stars": [
         {
-          "name": "Michael J. Lin primary",
+          "name": "Michael J. Lim primary",
           "type": "star"
         }
       ],
@@ -111819,12 +111831,12 @@
       "planets": []
     },
     {
-      "name": "Toroth",
+      "name": "Toroth system",
       "category": "Single",
       "notes": "Auto-generated from Memory Alpha (MediaWiki Action API) category listings.",
       "stars": [
         {
-          "name": "Toroth primary",
+          "name": "Toroth system primary",
           "type": "star"
         }
       ],
@@ -114908,6 +114920,9 @@
           "name": "All's Well That Ends Well"
         },
         {
+          "name": "Allcot Bock"
+        },
+        {
           "name": "Allcroft"
         },
         {
@@ -117587,7 +117602,7 @@
           "name": "Betazoid wedding"
         },
         {
-          "name": "Betelgeuse (planet)"
+          "name": "Betelgeuse"
         },
         {
           "name": "Beth Delta I"
@@ -117879,6 +117894,18 @@
         },
         {
           "name": "BMW R75"
+        },
+        {
+          "name": "BNZ011A"
+        },
+        {
+          "name": "BNZ044C"
+        },
+        {
+          "name": "BNZ050B"
+        },
+        {
+          "name": "BNZ060A"
         },
         {
           "name": "Bo"
@@ -135734,7 +135761,7 @@
           "name": "Michael Eddington"
         },
         {
-          "name": "Michael J. Lin"
+          "name": "Michael J. Lim"
         },
         {
           "name": "Michael J. Smith"
@@ -148172,7 +148199,7 @@
           "name": "Toronto Paramedic Services"
         },
         {
-          "name": "Toroth (planet)"
+          "name": "Toroth"
         },
         {
           "name": "Torres"
